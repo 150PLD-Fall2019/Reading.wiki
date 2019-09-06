@@ -30,3 +30,22 @@ Dana's Language is...
 -> Not Typed
 ... JAVASCRIPT!
 ____________________________________________________
+
+Jeanne-Marie (JM) Musca
+
+Group:
+  Byron, Long, JM
+
+Noteworthy Questions:
+
+  - Is the language domain specific?
+  - Is it used in domain X?
+  - Does it use symbol X alot?
+  - Is it a popular language?
+  - Does its name start with "i"?
+
+Chosen Languages:
+  - Byron: SQL
+  - Long: Python
+  - JM: impcore
+____________________________________________________
