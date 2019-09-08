@@ -49,3 +49,23 @@ Chosen Languages:
   - Long: Python
   - JM: impcore
 ____________________________________________________
+Group: Matt Turner, Chris Phifer, Harrison Kaiser
+Scribe: Harrison Kaiser
+
+Major Themes of Yes/No Questions:
+
+# Language Features
+Using language features was an easy way to eliminate large sets of languages.
+ - Monadas
+ - Pattern Matching
+ - Staticly Typed
+ - Lexical Scope
+
+# Language Properties
+ - Age of Language
+ - Functional
+ - Who created the Language (i.e. was it a large company?)
+
+Matt Turner - BASIC
+Chris Phifer - Rust
+Harrison Kaiser - Scheme
