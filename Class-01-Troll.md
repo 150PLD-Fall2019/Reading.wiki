@@ -12,19 +12,9 @@ Running list of typos / issues found in the paper:
 ### Q1
 
 ### Q2
-Group: Maddie, Charlie, Jaclyn
-- No, if we wanted to ensure accessibility to non-programmers, and keep the language simple. Don’t need to include unnecessary and complicating functionality
-- Yes, if we wanted to extend functionality and perform more complex logic. Would make the language must less accessible and complicated. 
-
 
 ### Q3
 
 ### Q4
 
 ### Q5
-
-Group: Maddie, Charlie, Jaclyn
-- error messages, syntax highlighting, ability to access history of commands, 
-- should be easily downloadable (or require no downloading), accessible, understandable since Troll was intended to be used by non-programmers and programmers alike
-- easy to use graphical interface, mobile friendly 
-- tutorial environment 
