@@ -69,3 +69,14 @@ Using language features was an easy way to eliminate large sets of languages.
 Matt Turner - BASIC
 Chris Phifer - Rust
 Harrison Kaiser - Scheme
+
+____________________________________________________
+Group: Charlie DeLorey, Patrick Wolfe, Henry ___
+
+Insightful questions:
+- Is it functional?
+- Is it mutable?
+- Is it statically typed?
+- Did you learn it in a Tufts course?
+- Is it compiled?
+- Does it have a garbage collector?
