@@ -11,10 +11,23 @@ Running list of typos / issues found in the paper:
 
 ### Q1
 
+Troll is a domain-specific language.
+
+Advantages:
+- terse notation
+- less boilerplate than loading a package in an existing language; constraints can be freeing
+
+Disadvantages:
+- inflexible
+- integrates poorly into other languages
+- hard to learn; unfamiliar syntax for anything complex
+
 ### Q2
 
 ### Q3
 
 ### Q4
+
+- Local bindings are slow because the normalized probability distribution of the variable assigned to must be calculated first, so some optimizations are lost. However, we were not sure if some local bindings could be (or are) optimized. e.g. `x := d6; x + x` is equivalent to `2*d6` (we think); is the first one slower, and does it have to be?
 
 ### Q5
