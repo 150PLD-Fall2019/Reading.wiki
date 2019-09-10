@@ -35,8 +35,8 @@ Disadvantages:
 - Local bindings are slow because the normalized probability distribution of the variable assigned to must be calculated first, so some optimizations are lost. However, we were not sure if some local bindings could be (or are) optimized. e.g. `x := d6; x + x` is equivalent to `2*d6` (we think); is the first one slower, and does it have to be?
 
 - Local bindings might be slow because instantiated values persist forever. 
-- One optimization might be to do a liveness analysis on variables, to see when they can be safely overwritten. 
-- Another optimization would be to make the expressions clearer to try to make the let substitution more explicit:
-- For the above, Jack suggested, "In a world where x := 6,______________", which is explicit about what's going on - especially if you use the movie-guy voice.
+  * One optimization might be to do a liveness analysis on variables, to see when they can be safely overwritten. 
+  * Another optimization would be to make the expressions clearer to try to make the let substitution more explicit:
+  * For the above, Jack suggested, "In a world where x := 6,______________", which is explicit about what's going on - especially if you use the movie-guy voice.
 
 ### Q5
