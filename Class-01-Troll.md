@@ -30,6 +30,8 @@ Disadvantages:
 
 ### Q3
 
+Yes I would want a way to encode a larger game.
+
 ### Q4
 
 - Local bindings are slow because the normalized probability distribution of the variable assigned to must be calculated first, so some optimizations are lost. However, we were not sure if some local bindings could be (or are) optimized. e.g. `x := d6; x + x` is equivalent to `2*d6` (we think); is the first one slower, and does it have to be?
@@ -39,5 +41,7 @@ Disadvantages:
   * If true, one optimization might be to do a liveness analysis on variables, to see when they can be safely overwritten. 
   * Another unrelated optimization would be to try to make what's going on in the let substitution more explicit:
   * For the above, Jack suggested, "In a world where x := 6,______________", which is explicit about what's going on - especially if you use the movie-guy voice.
+The interpreter which calculates probability distributions must calculate all possible outcomes. Since the two `x`s after the semicolon in the expression must be the same dice roll. In order to calculate the expression for `x + x` we must construct the finite map. This makes the expression expensive.
 
 ### Q5
+Graphical interpretation? -- Juypyter notebook kernel?
