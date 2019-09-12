@@ -32,6 +32,10 @@ Troll is a domain-specific language.
 - A library added on to an existing language would be simpler for programmers who already knew that language to learn and have access to
 
 ### Q2
+- Could feed a string into a Troll function call, where the string is the entire troll program
+- Could have a Troll interpreter object where you would be able to write things such as repeat constructs in the general-purpose language, and then simply call the Troll functions from within that
+    - But how do we perform the probability calculations if we're not using Troll functions to do the repetition?
+    - Could build up a Troll data type with each roll made, and call something like Troll.eval() with your data type whenever you want to evaluate the probability
 
 ### Q3
 
