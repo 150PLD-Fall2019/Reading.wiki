@@ -56,3 +56,12 @@ These sorts of features might be useful for a DSL whose domain is open-ended (fo
 There are cases where this may not always be clear.
 
 One reason to favor libraries would be the case where a language already offers some of the features that you would like to implement. Also, if the audience is already familiar with a language, simply adding a library might make it easier for them to use your tool.
+
+---------------------
+- Scribe: Remmy
+- Manager: Jacyln
+- Ambassador: Mert
+
+## Javascript
+
+We discussed about what the essence of Javascript was, which we proposed to be anything Web-related. Our identification with regards to the usage of Javascript encompasses front end and back end purposes, as opposed to solely the front end, which Javascript is known better for. With the essence of Javascript in mind, we discussed about what was necessary and expected in Javascript, which we proposed to be any properties or operations that are DOM-related. We also discussed about what was extra in Javascript, including the optional semicolon. It was a little hard for us to come up with extraneous features of Javascript, because different aspects of Javascript had specific use cases and clients. We talked about input validation in the front end versus the back end, where the front end validation may be circumvented so it is better for validation to take place in the back end, but Javascript is now also used for the back end so this case doesn't work. Our discussion ended here.
