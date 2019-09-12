@@ -14,12 +14,14 @@ Running list of typos / issues found in the paper:
 Troll is a domain-specific language.
 
 #### Advantages:
+
 - Terse notation
 - Less boilerplate than loading a package in an existing language; constraints can be freeing
 - Independent concrete syntax - in contrast, a library, package, or plugin, which uses some language's concrete syntax, needs to handle and support versioning of that language (i.e. Python 2.x vs Python 3.x)
 - Abstracts unnecessary information away from user (limited scope)
 
 #### Disadvantages:
+
 - Inflexible
 - Integrates poorly into other languages
 - Hard to learn; unfamiliar syntax for anything complex
