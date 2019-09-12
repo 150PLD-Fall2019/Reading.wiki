@@ -17,3 +17,42 @@ We also discussed the question of deciding to build a language or a library.
 
 - Input and output (from your system) are more easily generated/handled programmatically
 - Libraries are easier for other programmers/engineers to use and edit
+
+---------------------
+# Ocaml
+- Scribe: JM 
+- Manager: Jake
+- Ambassador: Jack
+
+### About Ocaml
+- General Purpose Language that is related to ML 
+- Designed to be academic language which can evolve quickly
+- It adopts the functional programming features of ML, and adds type safe object oriented programming features.
+   - We aren't familiar with anyone who uses the OO part of Ocaml
+
+###  How a DSL might capture the essence of Ocaml
+#### Expected Features:
+- Creating data types with value constructors
+- Pattern matching
+- Extendable
+
+These sorts of features might be useful for a DSL whose domain is open-ended (for instance, a game building language). However, these features are pretty general, and we had a hard time thinking about how they might appear in a DSL.
+
+### Superfluous Features
+- Object Oriented Programming
+
+### Checklist
+- [ ] Who is the audience? 
+  - What do they already use? 
+
+- [ ] Use case
+  - Would your audience use language you are designing? 
+
+- [ ] Scope
+  - Before adding something: does it complicate what the language already does?
+  - Number of features: Can you do all the features you are proposing very well? Or, will quality of each feature be compromised? 
+
+# Language vs Library
+There are cases where this may not always be clear.
+
+One reason to favor libraries would be the case where a language already offers some of the features that you would like to implement. Also, if the audience is already familiar with a language, simply adding a library might make it easier for them to use your tool.
