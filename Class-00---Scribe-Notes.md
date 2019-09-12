@@ -31,20 +31,20 @@ Dana's Language is...
 ... JAVASCRIPT!
 ____________________________________________________
 
-Group: David Zabner, Kostas Tsiampouris, Jacob Bennert
+Group: David Zabner, Kostas Tsiampouris, Jacob Bennert\n
 Scribe: Jacob Bennert
 
 Questions:
-Is it a functional language?
-Is it a 105 language?
-Is it statically typed?
-Does it have object-oriented functionality?
-Is it a terrible language?
+* Is it a functional language?
+* Is it a 105 language?
+* Is it statically typed?
+* Does it have object-oriented functionality?
+* Is it a terrible language?
 
 Languages:
-David - Bash
-Kostas - OCaml
-Jacob - Typed microScheme
+* David - Bash
+* Kostas - OCaml
+* Jacob - Typed microScheme
 ____________________________________________________
 
 Jeanne-Marie (JM) Musca
