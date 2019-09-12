@@ -19,11 +19,11 @@ We also discussed the question of deciding to build a language or a library.
 - Libraries are easier for other programmers/engineers to use and edit
 
 ---------------------
-# Ocaml
 - Scribe: JM 
 - Manager: Jake
 - Ambassador: Jack
 
+## Ocaml
 ### About Ocaml
 - General Purpose Language that is related to ML 
 - Designed to be academic language which can evolve quickly
@@ -52,7 +52,7 @@ These sorts of features might be useful for a DSL whose domain is open-ended (fo
   - Before adding something: does it complicate what the language already does?
   - Number of features: Can you do all the features you are proposing very well? Or, will quality of each feature be compromised? 
 
-# Language vs Library
+## Language vs Library
 There are cases where this may not always be clear.
 
 One reason to favor libraries would be the case where a language already offers some of the features that you would like to implement. Also, if the audience is already familiar with a language, simply adding a library might make it easier for them to use your tool.
