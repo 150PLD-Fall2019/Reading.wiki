@@ -65,3 +65,22 @@ One reason to favor libraries would be the case where a language already offers 
 ## Javascript
 
 We discussed about what the essence of Javascript was, which we proposed to be anything Web-related. Our identification with regards to the usage of Javascript encompasses front end and back end purposes, as opposed to solely the front end, which Javascript is known better for. With the essence of Javascript in mind, we discussed about what was necessary and expected in Javascript, which we proposed to be any properties or operations that are DOM-related. We also discussed about what was extra in Javascript, including the optional semicolon. It was a little hard for us to come up with extraneous features of Javascript, because different aspects of Javascript had specific use cases and clients. We talked about input validation in the front end versus the back end, where the front end validation may be circumvented so it is better for validation to take place in the back end, but Javascript is now also used for the back end so this case doesn't work. Our discussion ended here.
+
+---------------------
+- Scribe: Long
+- Manager: Yash
+- Ambassador: Jingqi
+
+## Python
+
+We discussed Python, which is a general purpose language known for being very easy to pick up. When we were discussing the essence of Python, it is hard to come up with anything beyond its primitive types, the interactive shell, and basic functions on types. Since Python has such a large standard library, it is hard to get to the essence of it. However, we all agree that the general selling point of Python is its very intuitive syntax, so perhaps the large standard library is necessary to support this.
+
+### Superfluous Features
+- a lot of things since Python has an enormous standard library
+
+## Checklist for DSL designers
+- [ ] What are we trying to accomplish with this DSL?
+- [ ] What are the key things we need to do to accomplish our objective (ie memory management, abstractions)?
+- [ ] What do we want this language to offer that others don't?
+- [ ] What important optimizations can we make (ie approximation of dice-rolling probability space)?
+- [ ] Which general purpose language should we use to build this DSL (based on use case)?
