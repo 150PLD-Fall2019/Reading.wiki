@@ -41,7 +41,7 @@ These sorts of features might be useful for a DSL whose domain is open-ended (fo
 ### Superfluous Features
 - Object Oriented Programming
 
-### Checklist
+## Checklist for DSL designers
 - [ ] Who is the audience? 
   - What do they already use? 
 
