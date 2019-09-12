@@ -29,7 +29,7 @@ Troll is a domain-specific language.
 - Hard to learn; unfamiliar syntax for anything complex
 - Limited applicability and perhaps also adoption (limited scope)
 - Cost of design, implementation, and maintenance
-- A library added on to an existing language would be simpler for programmers to learn and have access to
+- A library added on to an existing language would be simpler for programmers who already knew that language to learn and have access to
 
 ### Q2
 
