@@ -31,8 +31,8 @@ Dana's Language is...
 ... JAVASCRIPT!
 ____________________________________________________
 
-Group: David Zabner, Kostas Tsiampouris, Jacob Bennert\n
-Scribe: Jacob Bennert
+Group: David Zabner, Kostas Tsiampouris, Jacob Bennert  
+Scribe: Jacob Bennert  
 
 Questions:
 * Is it a functional language?
