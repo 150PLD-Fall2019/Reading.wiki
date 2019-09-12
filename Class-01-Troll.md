@@ -19,6 +19,8 @@ Troll is a domain-specific language.
 - Less boilerplate than loading a package in an existing language; constraints can be freeing
 - Independent concrete syntax - in contrast, a library, package, or plugin, which uses some language's concrete syntax, needs to handle and support versioning of that language (i.e. Python 2.x vs Python 3.x)
 - Abstracts unnecessary information away from user (limited scope)
+- Better able to specify its domain
+- Don't need previous knowledge of another context (i.e. another language)
 
 #### Disadvantages:
 
@@ -27,6 +29,7 @@ Troll is a domain-specific language.
 - Hard to learn; unfamiliar syntax for anything complex
 - Limited applicability and perhaps also adoption (limited scope)
 - Cost of design, implementation, and maintenance
+- A library added on to an existing language would be simpler for programmers to learn and have access to
 
 ### Q2
 
