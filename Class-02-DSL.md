@@ -96,4 +96,4 @@ In the case of Ti<i>k</i>Z, the author chose "both" as the answer to this questi
 ---------------------
 - Scribe: Pi
 - Manager: N/A
-- Ambassador: 
+- Ambassador: [I'm bad with names, and I only wrote down their name on the paper I turned in. Oops.]
