@@ -84,3 +84,16 @@ We discussed Python, which is a general purpose language known for being very ea
 - [ ] What do we want this language to offer that others don't?
 - [ ] What important optimizations can we make (ie approximation of dice-rolling probability space)?
 - [ ] Which general purpose language should we use to build this DSL (based on use case)?
+
+## Ti<i>k</i>Z ist _kein_ Zeichenprogramm
+
+Ti<i>k</i>Z is a domain-specific language embedded as a library within another domain-specific language, LaTeX. LaTeX is used for typesetting papers, and Ti<i>k</i>Z is used for generating vector images within LaTeX documents. By being an embedded library instead of a standalone product, Ti<i>k</i>Z is able to use constructs already present in LaTeX, such as lists, loops, and numerical calculations. Also, when mathematical expressions are used within diagrams, Ti<i>k</i>Z gets to pass all of that formatting up to LaTeX to deal with.
+
+### Languages vs Libraries
+
+In the case of Ti<i>k</i>Z, the author chose "both" as the answer to this question, which shows that it's not always clear when one should be used instead of the other. Libraries are great when a language is missing functionality that makes sense for it to have; lots of mathematical and scientific papers need diagrams, and existing ways of doing this required using an external tool to render an image and then importing that image. Libraries are also good when they prevent a lot of "reinventing the wheel". Independent languages are good if the intended use-case is interacting mostly/entirely within the REPL. Languages are also useful when there is a need to output an artifact, such as a binary executable. Ti<i>k</i>Z produces artifacts in the form of vector images, but specifically vector images that LaTeX can read.
+
+---------------------
+- Scribe: Pi
+- Manager: N/A
+- Ambassador: 
