@@ -12,5 +12,7 @@
 * Parametric polymorphism
   * A way to write a function or data type such that it can handle and/or operate on values without depending on their type.
 
+* Ad-hoc Polymorphism
+  * Allows values to exhibit different behavior when viewed as different types.
 * Syntax construction functions
  lam, var, tup, etc. (for examples see cross2a, cross2b examples from the paper)
