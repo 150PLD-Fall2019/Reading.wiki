@@ -97,3 +97,16 @@ In the case of Ti<i>k</i>Z, the author chose "both" as the answer to this questi
 - Scribe: Pi
 - Manager: N/A
 - Ambassador: [I'm bad with names, and I only wrote down their name on the paper I turned in. Oops.]
+
+
+## Cmake
+
+We discussed Cmake, a DSL / Tool for building complex systems across multiple environments. For example: if you had a product which needed to be compiled on different hardware, using different compilation mechanisms, Cmake allows that to be abstracted away from the platform compilation specifics. 
+
+It is a DSL and likely wouldn't make sense as a library per say. However, it's obscure and has a learning curve. A Meta-language for making make (or similar) files is a good high-level description of Cmake. The use case is limited to people who have the exact need for something that Cmake does.   
+
+
+---------------------
+- Scrrrribidy-scribe: Jared
+- Ambassador: Skye S 
+- Manager: Maddie
