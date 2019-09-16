@@ -28,3 +28,8 @@
   * functions used to construct expressions and patterns - essentially functions that build 
    representations of parts of a language's syntax 
   * examples: lam, var, tup, etc. (for examples see cross2a, cross2b examples from the paper)
+
+* Algorithmic Program Construction
+   * Procedural generation of code, based on an algorithm specifying how the code should behave.
+
+
