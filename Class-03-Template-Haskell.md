@@ -23,6 +23,6 @@ Running list of typos / errors found in the Template Haskell paper:
 ## Three layers of Template Haskell/Relations between them
 - Compiling - State of normal compilation
 - Bracket - State of compiling code within bracket quotes
-- Splicing - State of compiling code within body of splice
+- Splicing - State entered when encountering escape within quasi-quotes
 
 ### Advantages/Disadvantages of using each layer
