@@ -32,4 +32,5 @@
 * Algorithmic Program Construction
    * Procedural generation of code, based on an algorithm specifying how the code should behave.
 
-
+* Conditional Compilation
+   * A technique that allows the compiler to produce differences in the generated executable program (some parts of the code compiled and others ignored) based on parameters provided during compilation. This technique is commonly used for cross-platform development, where there may be differences when running the software on different platforms.
