@@ -15,7 +15,14 @@ Running list of typos / errors found in the Template Haskell paper:
 ### Advantages: 
 - Language is easy to pick up
 
+
 ### Disadvantages: 
 - Blurs line between meta-programming/programming
+- Reuses syntax (i.e. $)
 
-## Three layers
+## Three layers of Template Haskell/Relations between them
+- Compiling - State of normal compilation
+- Bracket - State of compiling code within bracket quotes
+- Splicing - State of compiling code within body of splice
+
+### Advantages/Disadvantages of using each layer
