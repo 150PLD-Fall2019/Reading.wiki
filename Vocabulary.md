@@ -8,3 +8,6 @@
 
 * Program Reification
   * Saving the internal structure of a program during compiling.
+
+* Parametric polymorphism
+  * A way to write a function or data type such that it can handle and/or operate on values without depending on their type.
