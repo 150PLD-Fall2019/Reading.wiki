@@ -23,3 +23,7 @@
 
 * Conditional Compilation
   * allows different code to be generated when different parameters are provided when compiled (ie: #if macro in C)
+
+* Quasi Quotations 
+  * Notates metaprogram code
+  * [| ... |]
