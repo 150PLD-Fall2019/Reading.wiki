@@ -23,3 +23,8 @@
 
 * Template (tempate program)
   * Code skeletons that make up meta-programs.  In C++, these are encoded in the type system using a baroque angle-bracket syntax.  In Haskell, these are the fragments of code inside quasi-quotes.
+
+* Syntax-construction function
+  * functions used to construct expressions and patterns - essentially functions that build 
+   representations of parts of a language's syntax 
+  * examples: lam, var, tup, etc. (for examples see cross2a, cross2b examples from the paper)
