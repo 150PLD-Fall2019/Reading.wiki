@@ -17,3 +17,7 @@
 
 * Parametric Polymorphism
   * An implementation of generics (over types) that allows the programmer to implement a generic function once, independent of the parameterized type. This is in contrast to ad hoc polymorphism, where a function of a single name may have many implementations based on the type of the generic parameter.
+
+* Quasi-quotations
+  * Notates code that will be evaluated using a user defined syntax 
+  * [| ... |]
