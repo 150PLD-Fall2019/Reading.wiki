@@ -16,3 +16,6 @@
   * Allows values to exhibit different behavior when viewed as different types.
 * Syntax construction functions
  lam, var, tup, etc. (for examples see cross2a, cross2b examples from the paper)
+
+*Quasiquotation
+  * The user's interface for representing Haskell programs inside a program - constructed by placing quasiquote brackets around the code (e.g. [| _ |])
