@@ -27,3 +27,9 @@
 * Quasi Quotations 
   * Notates metaprogram code
   * [| ... |]
+
+* Abstract Data Types
+  * A type formed by the combination of other types (in Haskell specifically, ADT are product types)
+  * Ex: data Tree = Empty
+          | Leaf Int
+          | Node Tree Tree
