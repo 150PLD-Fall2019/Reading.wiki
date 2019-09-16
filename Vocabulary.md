@@ -12,10 +12,14 @@
 * Parametric polymorphism
   * A way to write a function or data type such that it can handle and/or operate on values without depending on their type.
 
+* Template (tempate program)
+  * Code skeletons that make up meta-programs.  In C++, these are encoded in the type system using a baroque angle-bracket syntax.  In Haskell, these are the fragments of code inside quasi-quotes.
+
+
 * Ad-hoc Polymorphism
   * Allows values to exhibit different behavior when viewed as different types.
 * Syntax construction functions
  lam, var, tup, etc. (for examples see cross2a, cross2b examples from the paper)
 
-*Quasiquotation
-  * The user's interface for representing Haskell programs inside a program - constructed by placing quasiquote brackets around the code (e.g. [| _ |])
+* Template (tempate program)
+  * Code skeletons that make up meta-programs.  In C++, these are encoded in the type system using a baroque angle-bracket syntax.  In Haskell, these are the fragments of code inside quasi-quotes.
