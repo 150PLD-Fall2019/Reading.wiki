@@ -15,12 +15,13 @@ Running list of typos / errors found in the Template Haskell paper:
 ### Advantages: 
 - Language is easy to pick up
 - Can be easy to swap between compile-time and run-time code (if using quasi-quote notation)
-
+- The program writer is already writing in the original language so they are guaranteed to know how to write the same language when meta-programming
 
 ### Disadvantages: 
 - Blurs line between meta-programming/programming
 - Reuses syntax (i.e. $)
 - Compiler may not terminate due to evaluation of arbitrary code
+- Non-termination at compile-time is more difficult to debug than non-termination at run-time
 - Compilation process now more difficult to understand
 
 ## Three layers of Template Haskell/Relations between them
