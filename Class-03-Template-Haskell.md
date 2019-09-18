@@ -18,7 +18,7 @@ Running list of typos / errors found in the Template Haskell paper:
 - The program writer is already writing in the original language so they are guaranteed to know how to write the same language when meta-programming
 
 ### Disadvantages: 
-- Blurs line between meta-programming/programming
+- Blurs line between meta-programming/programming - programmers need to think about the function in both contexts
 - Reuses syntax (i.e. $)
 - Compiler may not terminate due to evaluation of arbitrary code
 - Non-termination at compile-time is more difficult to debug than non-termination at run-time
@@ -49,6 +49,6 @@ There is no guarantee in the type of `sel` that the `Expr` produced is correct o
 
 ### Precision
 
-The type could be made more precise by using a type for positive integers rather than `Int`, but beyond this the expressiveness of the Haskell type system would need to be increased (e.g. with dependent types) in order to restrict the produced `Expr`.
+The type could be made more precise by using a type for positive integers rather than `Int`, but beyond this, the expressiveness of the Haskell type system would need to be increased (e.g. with dependent types) in order to restrict the produced `Expr`, since the type of the resulting Expr would depend on sel's arguments.
 
 ## Ensuring Lexical Scoping
