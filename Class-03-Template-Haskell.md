@@ -1,5 +1,11 @@
-# Template Haskell Class Discussion
+# Errata
 
+Running list of typos / errors found in the Template Haskell paper:
+
+- Second column of page one, first bullet point under the heading regarding the synthesis of previous work: "The representation of code by an ordinary algebraic datatype makes it possible **to** use Haskell’s existing mechanisms..." (the 'to' is missing in the paper)
+- Second column of page six, directly below the `cross2e` example: "This **usees** the quasi-quote notation for patterns..." (misspelling of 'uses')
+
+# Class Discussion
 ### Question 1: adv and disadv of having the lang that executes at compile and run times. 
 Advantage: 
 - a lot easier to use existing libraries and programming skills 
@@ -37,14 +43,6 @@ In class question: can we qualify these by saying “this doesn’t use IO”
 Question by Kathleen : how would specifying types would be limiting = the type depends on the value!!!! type systems are generally constructed such that types never depend on values. 
 
 We’re talking about a “dependent-type system”
-
-## Errata
-
-Running list of typos / errors found in the Template Haskell paper:
-
-- Second column of page one, first bullet point under the heading regarding the synthesis of previous work: "The representation of code by an ordinary algebraic datatype makes it possible **to** use Haskell’s existing mechanisms..." (the 'to' is missing in the paper)
-- Second column of page six, directly below the `cross2e` example: "This **usees** the quasi-quote notation for patterns..." (misspelling of 'uses')
-
 
 # Small Group Discussion
 
