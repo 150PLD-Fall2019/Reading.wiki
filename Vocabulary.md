@@ -33,6 +33,7 @@
   * Ex: data Tree = Empty
           | Leaf Int
           | Node Tree Tree
+  * Ex: data Suit = Spades | Hearts | Diamonds | Clubs
 
 * Ad-hoc Polymorphism
   * When a value (one single name) can adopt different types, if it has been implemented for those types
