@@ -20,17 +20,25 @@
 
 #### Problem
 
-- Sometimes it is ambiguous what `pict` to identify with `find-` (e.g. for drop shadows); `launder 
+- Sometimes it is ambiguous what `pict` to identify with `find-` (e.g. for drop shadows); `launder` makes particular visible things un-`find-`-able
 
 #### Advantages
 
+- Very easy to understand operation
+
 #### Disadvantages
+
+- Limiting when you need access to all instances of an ambiguous match
 
 #### Other solutions
 
 ### Why do the designers provide both drawing contexts and the `pict` abstraction?
 
+- Like Template Haskell, the designers provide both a very low-level set of primitives for flexibility and a high-level abstraction (i.e. `pict`) over that low-level system with commonly useful conveniences
+
 ### Why would the designers want to migrate to a small set of primitives?
+
+- A small set of primitives is easier to maintain, and
 
 ### What does it mean that the designers made `slide` imperative? Advantages / disadvantages?
 
