@@ -35,31 +35,39 @@
 ### Why do the designers provide both drawing contexts and the `pict` abstraction?
 
 - Like Template Haskell, the designers provide both a very low-level set of primitives for flexibility and a high-level abstraction (i.e. `pict`) over that low-level system with commonly useful conveniences
+- In case pict functionalities are not sufficient or if a user might want more direct access and control, the drawing context is also provided
 
 ### Why would the designers want to migrate to a small set of primitives?
 
-- A small set of primitives is easier to maintain, and reduces the cognitive overhead of the users. The most important thing is that the available primitives cover the determined problem space
+- A small set of primitives is easier to maintain, and reduces the cognitive overhead of the users. The most important thing is that the available primitives cover the determined problem space.
+- Instead of trying to guess what functionality a user might want, the designers could also just leave it up to the users to build what they want by providing a minimal set of tools.
 
 ### What does it mean that the designers made `slide` imperative? Advantages / disadvantages?
 
 #### What does it mean
 
 - Slides can be created "on-the-fly"
+- Slides are made imperative by writing slides as a sequence of iterleaved definitions and expressions, so that the slides appear stateful
 
 #### Advantages
 
 - Can't reuse slides (in the sense of making presentations not repetitive; sort of a meta-advantage)
+- Can run through slides as though statefully
 
 #### Disadvantages
 
 - Can't reuse slides :)
+- The code won't look so functional
 
 ### Advantages / disadvantages of rendering slides during presentations instead of in advance?
 
 #### Advantages
 
 - Cross-platform support (i.e. presentation context support)
+- Can know screen details (i.e. resolution, which is useful to match display's pixels instead of units in virtual 1026x768 space)
 
 #### Disadvantages
 
 - Rendering slides might not terminate, presentation takes literally infinite time
+- Rendering time for complex slides
+- Must go through slides sequentially to view slide (i.e. can't choose which slide to start on)
