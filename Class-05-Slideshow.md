@@ -38,8 +38,28 @@
 
 ### Why would the designers want to migrate to a small set of primitives?
 
-- A small set of primitives is easier to maintain, and
+- A small set of primitives is easier to maintain, and reduces the cognitive overhead of the users. The most important thing is that the available primitives cover the determined problem space
 
 ### What does it mean that the designers made `slide` imperative? Advantages / disadvantages?
 
+#### What does it mean
+
+- Slides can be created "on-the-fly"
+
+#### Advantages
+
+- Can't reuse slides (in the sense of making presentations not repetitive; sort of a meta-advantage)
+
+#### Disadvantages
+
+- Can't reuse slides :)
+
 ### Advantages / disadvantages of rendering slides during presentations instead of in advance?
+
+#### Advantages
+
+- Cross-platform support (i.e. presentation context support)
+
+#### Disadvantages
+
+- Rendering slides might not terminate, presentation takes literally infinite time
