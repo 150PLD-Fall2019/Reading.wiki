@@ -11,6 +11,7 @@
 - Can use one `pict` and implement step-wise slide refinement
 - No weird stateful side-effects where modifying one slide modifies others
 - This is a declarative problem, and functional languages are good at expressing declarative ideas
+- Functional languages make the creation and reuse of data structures very easy
 
 #### Disadvantages
 
@@ -25,10 +26,13 @@
 #### Advantages
 
 - Very easy to understand operation
+- Solves the specific problem of making drop shadows
 
 #### Disadvantages
 
 - Limiting when you need access to all instances of an ambiguous match
+- Launder may be a confusing term
+- May be an "extra" or "unnecessary" feature
 
 #### Other solutions
 
@@ -47,12 +51,13 @@
 #### What does it mean
 
 - Slides can be created "on-the-fly"
-- Slides are made imperative by writing slides as a sequence of iterleaved definitions and expressions, so that the slides appear stateful
+- Slides are made imperative by writing slides as a sequence of interleaved definitions and expressions, so that the slides appear stateful
 
 #### Advantages
 
 - Can't reuse slides (in the sense of making presentations not repetitive; sort of a meta-advantage)
 - Can run through slides as though statefully
+- Can edit future slides mid-presentation
 
 #### Disadvantages
 
@@ -65,9 +70,12 @@
 
 - Cross-platform support (i.e. presentation context support)
 - Can know screen details (i.e. resolution, which is useful to match display's pixels instead of units in virtual 1026x768 space)
+- Can make runtime edits to slides
 
 #### Disadvantages
 
 - Rendering slides might not terminate, presentation takes literally infinite time
 - Rendering time for complex slides
 - Must go through slides sequentially to view slide (i.e. can't choose which slide to start on)
+- Pre-rendered slides (i.e. pictures) may not support animations
+- "Everything could go wrong" at runtime based on bad runtime configuration
