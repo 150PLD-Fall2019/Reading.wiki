@@ -1,0 +1,8 @@
+- What existing functionality or infrastructure do I want to reuse?
+- What results do I want to produce?
+- Who are my users?
+- Why are my users using my language?
+- What are my users able to do?
+- How can I simplify the number of features?
+- How can my language be extended?
+- What optimizations can I do for domain in my language?
