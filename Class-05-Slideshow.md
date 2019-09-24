@@ -1,7 +1,4 @@
 # Slideshow
-
-## Errata
-
 ## Group Discussion Questions
 
 ### What are the advantages / disadvantages of making operations on `pict`s functional?
