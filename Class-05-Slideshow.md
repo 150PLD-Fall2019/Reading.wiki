@@ -9,10 +9,12 @@
 - No weird stateful side-effects where modifying one slide modifies others
 - This is a declarative problem, and functional languages are good at expressing declarative ideas
 - Functional languages make the creation and reuse of data structures very easy
+- Allows composition of different functions we want to apply to a `pict` (ie different styling, positioning)
 
 #### Disadvantages
 
 - Difficult to track information that is "usefully" mutable; e.g. cannot just say "slap on the current slide number"
+- Hard to get information about the data structure, since it's stateless
 
 ### What problem was `launder` introduced to solve? Advantages / disadvantages of this representation? Other solutions?
 
@@ -76,3 +78,4 @@
 - Must go through slides sequentially to view slide (i.e. can't choose which slide to start on)
 - Pre-rendered slides (i.e. pictures) may not support animations
 - "Everything could go wrong" at runtime based on bad runtime configuration
+- We don't know what slides will look like until it's rendered
