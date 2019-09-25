@@ -8,13 +8,19 @@
 
 - What results do I want to produce? - "... will be familiar to anyone who has implemented a memory manager."
 - Who are my users? - "... and, as a bonus, might have seen how students struggle with {PROBLEMS THE DSL IS TRYING TO SOLVE}"
+  - Also, first paragraph specifically states "anyone who has implemented a memory manager"
+- Why are my users using my language?
+  - Again, first paragraph of "implemented a memory manager"
+- What are my users able to do?
+  - Again, first paragraph of "implemented a memory manager"
 
 #### Our Design Questions that are Missing
 
 - How can I simplify the number of features?
 - How can my language be extended?
 - What optimizations can I do for domain in my language?
-
+- What existing functionality or infrastructure do I want to reuse?
+  - Not mentioned beyond name-dropping Immix.
 
 None of these seem as if they would fit in these particular reviews; they're more focused on language extensibility while the review is focused on presentation of the ideas to the potential audience.
 
@@ -22,16 +28,26 @@ None of these seem as if they would fit in these particular reviews; they're mor
 
 #### Where There Weren't Design Questions
 
+The second half was only about the paper itself, not the design.
+
 ### Review 2
 
 #### Instances of the Design Questions
 
 - What are my users able to do? - "I am not really sure what a {PROGRAM IN THE DSL} can be used for?"'
+- What results do I want to produce
+  - second paragraph expresses uncertainty about the purpose.
+- How can I simplify the number of features?
+  - Second review mentions "when talking about how memory is laid out I would
+    often describe how the various bits and bytes are laid out."
+- How can my language be extended?
+  - Second review mentions "it would be much easier to motivate the choices for
+    the description if there was a simple tool that used it, or if there was a
+    way for developers [etc...]"
 
 #### Our Design Questions that are Missing
 
-- How can I simplify the number of features?
-- How can my language be extended?
+- What existing functionality or infrastructure do I want to reuse?
 - What optimizations can I do for domain in my language?
 
 None of these seem as if they would fit in these particular reviews; they're more focused on language extensibility while the review is focused on presentation of the ideas to the potential audience.
@@ -48,14 +64,21 @@ None of these seem as if they would fit in these particular reviews; they're mor
 
 #### Instances of the Design Questions
 
+- What existing functionality or infrastructure do I want to reuse?
+  - Review 1 mentions "database solution or an XML table"
 - What results do I want to produce? - "... to perform extremely specific operations on directory information."
 - Who are my users? - "The potential target audience for this is tiny."
 
 #### Our Design Questions that are Missing
 
+- What are my users able to do?
+- How can I simplify the number of features?
+- How can my language be extended?
+
 #### Design Questions We Don't Yet Have
 
 - Implied question: "Why are you dumb and why did you make me read this?" This is not very helpful, and this review in general did not offer actionable advice.
+  - Especially the condescension of the quoted "cute".
 
 #### Where There Weren't Design Questions
 
@@ -63,6 +86,12 @@ None of these seem as if they would fit in these particular reviews; they're mor
 
 #### Instances of the Design Questions
 
+- What results do I want to produce
+  - Review 2 states "DSL for manipulating file stores" and "utility [...] is
+    [...] immediately obvious."
+* What are my users able to do?
+  - The second review states "use cases essentially boil down to querying the
+    file store for various pieces of information."
 - How can my language be extended? - "A way to update file stores."
 
 #### Our Design Questions that are Missing
@@ -74,6 +103,8 @@ None of these seem as if they would fit in these particular reviews; they're mor
 #### Where There Weren't Design Questions
 
 ### Review 3
+
+This review did not discuss design questions
 
 #### Instances of the Design Questions
 
