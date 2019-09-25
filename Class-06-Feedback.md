@@ -15,6 +15,7 @@
 - How can my language be extended?
 - What optimizations can I do for domain in my language?
 
+
 None of these seem as if they would fit in these particular reviews; they're more focused on language extensibility while the review is focused on presentation of the ideas to the potential audience.
 
 #### Design Questions We Don't Yet Have
@@ -81,3 +82,27 @@ None of these seem as if they would fit in these particular reviews; they're mor
 #### Design Questions We Don't Yet Have
 
 #### Where There Weren't Design Questions
+
+
+
+
+Scribe Notes:
+
+Matt Turner
+Pi
+Jared
+Mert
+
+Paper 1
+
+Did not show concrete use cases. Reviewer one felt they needed a slower ramp up to allow potential users to understand how they would apply the language without understaning everything about it. 
+
+Did not consider audience. Reviewer two identified that they didn’t feel the approach presented by the paper mapped onto how they thought about the problem. 
+
+Paper 2
+
+Taking the idea of types beyond a piece of memory and extending it to a filesystem. 
+
+Reviewer one didn’t see that it was applicable to them. Felt that other DSLs (database and xml) could do what this system. 
+
+We talked a lot about the purpose of reviews and what good feedback was. 
