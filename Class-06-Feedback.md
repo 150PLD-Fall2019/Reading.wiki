@@ -157,7 +157,7 @@ big group discussion
 ******Scroll 4 More!!!!!)******
 
 ### Content vs Medium
-Criticisms of the paper and criticisms of the language are mixed together 
+Feedback for the paper and feedback for the language are mixed together 
 ex: 1st reviewer :
 The author has missed the marked on how familiar the reader is 
 ex: Instead of generalizing for algorithms authors focused on a specific one, which perhaps narrowed the focus? 
