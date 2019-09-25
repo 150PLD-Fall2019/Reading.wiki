@@ -47,13 +47,32 @@ None of these seem as if they would fit in these particular reviews; they're mor
 
 #### Instances of the Design Questions
 
+- What results do I want to produce? - "... to perform extremely specific operations on directory information."
+- Who are my users? - "The potential target audience for this is tiny."
+
 #### Our Design Questions that are Missing
 
 #### Design Questions We Don't Yet Have
 
+- Implied question: "Why are you dumb and why did you make me read this?" This is not very helpful, and this review in general did not offer actionable advice.
+
 #### Where There Weren't Design Questions
 
 ### Review 2
+
+#### Instances of the Design Questions
+
+- How can my language be extended? - "A way to update file stores."
+
+#### Our Design Questions that are Missing
+
+#### Design Questions We Don't Yet Have
+
+- Implied question: "Have you proven all the things?" This _is_ useful, because it can suggest actual actions the designer can take to improve their language.
+
+#### Where There Weren't Design Questions
+
+### Review 3
 
 #### Instances of the Design Questions
 
