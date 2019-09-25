@@ -6,7 +6,7 @@
 
 #### Instances of the Design Questions
 
-- What results do I want to produce? - ""
+- What results do I want to produce? - "... will be familiar to anyone who has implemented a memory manager."
 - Who are my users? - "... and, as a bonus, might have seen how students struggle with {PROBLEMS THE DSL IS TRYING TO SOLVE}"
 
 #### Our Design Questions that are Missing
