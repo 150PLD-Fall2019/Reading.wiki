@@ -163,6 +163,7 @@ The author has missed the marked on how familiar the reader is
 ex: Instead of generalizing for algorithms authors focused on a specific one, which perhaps narrowed the focus? 
 
 **Good practice to keep these separate in the reviews.  **
+
 “The medium is the message” — Matt Ahrens
 
 Thought: Criticisms on how the paper is written is “low hanging fruit” for the reviewers sometimes
