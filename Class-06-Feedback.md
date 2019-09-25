@@ -1,4 +1,4 @@
-# Feedback and reviewing
+# Feedback and reviewing (SCROLL DOWN FOR THE BIG DISCUSSION)
 
 ## Language 1
 
@@ -149,3 +149,54 @@ Abstract 2:
 - reviewer 1: not a very constructive review, but claims that abstraction is wrong for the use case
 - reviewer 2: discussion on implementation and evaluation of implementation is missing
 - reviewer 3: “clean solution,”  DSL provides a good number of features, shows different features, do not make promises you can’t keep 
+
+big group discussion 
+====================
+
+******1st Paper Reviews (We did not get to cover the 2nd paper in class, though we did touch on language. ******
+******Scroll 4 More!!!!!)******
+
+### Content vs Medium
+Criticisms of the paper and criticisms of the language are mixed together 
+ex: 1st reviewer :
+The author has missed the marked on how familiar the reader is 
+ex: Instead of generalizing for algorithms authors focused on a specific one, which perhaps narrowed the focus? 
+
+**Good practice to keep these separate in the reviews.  **
+“The medium is the message” — Matt Ahrens
+
+Thought: Criticisms on how the paper is written is “low hanging fruit” for the reviewers sometimes
+
+### Question addressed : Who are my users, what are they able to do?
+“Students struggle to implement this” implies writer is in academia — but who is the User? Is it someone in the industry? Is it another academic? A student? All of the above? etc
+“The code shown [..] and the pain that goes with it will be familiar to anyone who has implemented a memory manager.” The users are likely people who manage memory? 
+
+### Question addressed: What are my users able to do ? 
+Reviewer2: “However I am not really sure what a program in {DSL} can be used” 
+
+### Question: How to edit our criteria? 
+* Which part is about the content of DSL and which part is 
+the way I present it? 
+* Important to distinguish both when asking for feedback and for giving feedback, Clarity!
+
+* Petition to refine “Why are my users using lng” to 
+“How much easier to use [as opposed to existing methods]”
+
+* Concrete results? 
+Minimum viable program? 
+* “How does a user use this?” environmental set-up, reproducing the experience of programming in the language
+* Even if  the reader / reviewer is a power user in the domain, they are still new to the DSL — 
+	Does the author onboard us to their language well?
+
+* What are the limitations of the design / language 
+
+### About language
+** If I give you 9 things, you’ll read the first one, do that, and very little chance you’ll continue — weighted feedback?
+** Not all positive feedback is constructive and not all negative feedback is evil 
+{Positive, Negative} X {Constructive, Vacuous}
+	      
+
+### Phrasing! 
+“If I was a user I would expect this” —> neutral 
+
+
