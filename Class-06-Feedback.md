@@ -141,14 +141,18 @@ We talked a lot about the purpose of reviews and what good feedback was.
 Charlie, JM, Maddie, Jaclyn
 Abstract 1:
 - abstract doesn’t mention who are the users, not clear who the users are
-- reviewer 1: says paper needs to be more accessible to readers
+- reviewer 1: says paper needs to be more accessible to readers, comments on the content and format of the paper
 - reviewer 2: doesn’t understand what DSL can be used for
 - writing style criticism is not a design question
 
 Abstract 2:
-- reviewer 1: not a very constructive review, but claims that abstraction is wrong for the use case
-- reviewer 2: discussion on implementation and evaluation of implementation is missing
-- reviewer 3: “clean solution,”  DSL provides a good number of features, shows different features, do not make promises you can’t keep 
+- reviewer 1: not a very constructive review, but claims that abstraction is wrong for the use case, tone of review is negative and distracting from the actual content
+- reviewer 2: discussion on implementation and evaluation of implementation is missing, provides concrete example for improvement
+- reviewer 3: “clean solution,”  DSL provides a good number of features, shows different features, do not make promises you can’t keep
+
+Other Notes:
+- questions about distinguishing the reader/reviewer vs the users
+- 
 
 
 big group discussion 
