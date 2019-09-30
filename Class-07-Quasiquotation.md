@@ -33,4 +33,4 @@
 * Don't have to build compiler from ground up
 * Inherit useful features from host language - e.g. type checking, various data structures
 ### Disadvantages
-* Lightweight
+* Not as lightweight as standalone DSL
