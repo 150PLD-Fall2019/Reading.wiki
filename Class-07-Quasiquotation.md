@@ -14,7 +14,11 @@
 ** Embedded language can't be type-checked until runtime
 
 ## What are the advantages and disadvantages of implementing an Embedded DSL as a combinator library?
-* 
+### Advantages:
+* Works entirely within Haskell, doesn't require additional machinery
+### Disadvantages:
+* Uses Haskell to create many combinators, big potential time-suck, somewhat unintuitive
+* Combinators run at run-time - no compile-time type-checking!
 
 ## What are the advantages and disadvantages of implementing an Embedded DSL using quasiquotation vs. the approach taken in Slideshow?
 ### Advantages
@@ -22,5 +26,11 @@
 * Can use original concrete syntax
 ### Disadvantages
 * Unable to utilize pre-existing features such as DrScheme
+* Convenient to build off of pre-existing knowledge of language + syntax
 
 ## What are the advantages and disadvantages of implementing a DSL using quasiquotation vs. developing a stand-alone DSL?
+### Advantages
+* Don't have to build compiler from ground up
+* Inherit useful features from host language - e.g. type checking, various data structures
+### Disadvantages
+* Lightweight
