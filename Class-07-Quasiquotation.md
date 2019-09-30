@@ -40,3 +40,21 @@
 ### Disadvantages
 * Not as lightweight as standalone DSL
 * A standalone DSL is much more work to accomplish
+
+
+Ambassador: Maddie
+Manager: Long
+Scribe: Jared
+
+
+Q1: The user has to write a parser. That’s extra burden.
+
+Q2: User doesn’t have to know anything beyond the DSL syntax to use the language. Lowers the burden to entry. 
+
+Q4: Slideshow style DSLs allow reuse of scheme syntax and features, but cannot escape the syntax of the host language.
+
+Q5: Standalone DSLs can leverage optimization advantages that the host language has for free, instead of having to develop them on their own. 
+
+Quasiquotation allows you to bootstrap a DSL faster than doing the entire process standalone on your own.
+
+Standalone DSLs may have more advantages for nuanced domain specific optimization. 
