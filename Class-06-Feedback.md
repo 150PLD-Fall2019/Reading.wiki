@@ -26,6 +26,8 @@ None of these seem as if they would fit in these particular reviews; they're mor
 
 #### Design Questions We Don't Yet Have
 
+ - Will my users be able to read my documentation? Who will read my paper?
+
 #### Where There Weren't Design Questions
 
 The second half was only about the paper itself, not the design.
@@ -34,7 +36,7 @@ The second half was only about the paper itself, not the design.
 
 #### Instances of the Design Questions
 
-- What are my users able to do? - "I am not really sure what a {PROGRAM IN THE DSL} can be used for?"'
+- What are my users able to do? - "I am not really sure what a {PROGRAM IN THE DSL} can be used for?"
 - What results do I want to produce
   - second paragraph expresses uncertainty about the purpose.
 - How can I simplify the number of features?
@@ -77,8 +79,9 @@ None of these seem as if they would fit in these particular reviews; they're mor
 
 #### Design Questions We Don't Yet Have
 
-- Implied question: "Why are you dumb and why did you make me read this?" This is not very helpful, and this review in general did not offer actionable advice.
-  - Especially the condescension of the quoted "cute".
+ - Implied question: "Why are you dumb and why did you make me read this?" This is not very helpful, and this review in general did not offer actionable advice.
+   - Especially the condescension of the quoted "cute".
+ - Is the domain an appropriate place to make a DSL?
 
 #### Where There Weren't Design Questions
 
