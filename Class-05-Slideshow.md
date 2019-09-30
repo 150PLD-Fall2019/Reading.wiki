@@ -10,11 +10,13 @@
 - This is a declarative problem, and functional languages are good at expressing declarative ideas
 - Functional languages make the creation and reuse of data structures very easy
 - Allows composition of different functions we want to apply to a `pict` (ie different styling, positioning)
+- Consistent with host language
 
 #### Disadvantages
 
 - Difficult to track information that is "usefully" mutable; e.g. cannot just say "slap on the current slide number"
 - Hard to get information about the data structure, since it's stateless
+- No inheretence
 
 ### What problem was `launder` introduced to solve? Advantages / disadvantages of this representation? Other solutions?
 
@@ -43,7 +45,10 @@
 ### Why would the designers want to migrate to a small set of primitives?
 
 - A small set of primitives is easier to maintain, and reduces the cognitive overhead of the users. The most important thing is that the available primitives cover the determined problem space.
+
 - Instead of trying to guess what functionality a user might want, the designers could also just leave it up to the users to build what they want by providing a minimal set of tools.
+
+- You can implement them in multiple languages
 
 ### What does it mean that the designers made `slide` imperative? Advantages / disadvantages?
 
