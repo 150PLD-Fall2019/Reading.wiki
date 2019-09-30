@@ -15,6 +15,12 @@
 
 ## What are the advantages and disadvantages of implementing an Embedded DSL as a combinator library?
 * 
+
 ## What are the advantages and disadvantages of implementing an Embedded DSL using quasiquotation vs. the approach taken in Slideshow?
+### Advantages
+* Flexible - for instance, functions that take n-tuples are possible and type-checked at compile
+* Can use original concrete syntax
+### Disadvantages
+* Unable to utilize pre-existing features such as DrScheme
 
 ## What are the advantages and disadvantages of implementing a DSL using quasiquotation vs. developing a stand-alone DSL?
