@@ -31,15 +31,18 @@
 * Unable to utilize pre-existing features such as DrScheme
 * Convenient to build off of pre-existing knowledge of language + syntax
 * Can't have a new syntax
+* Enabling compile-time code increases compile times
 
 ## What are the advantages and disadvantages of implementing a DSL using quasiquotation vs. developing a stand-alone DSL?
 ### Advantages
 * Don't have to build compiler from ground up
 * Inherit useful features from host language - e.g. type checking, various data structures
 * Don't need to think in another language
+* Can run code at any time (ex. Graphics code has to run code at startup)
 ### Disadvantages
 * Not as lightweight as standalone DSL
 * A standalone DSL is much more work to accomplish
+* Can be harder to incorporate into a larger project
 
 
 Ambassador: Maddie
