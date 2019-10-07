@@ -18,3 +18,16 @@ It is defined by PADS but users can add error cases by making constrained types 
 - Why embed PADS in host languages rather than have it be in separate file to be fed into different compilers?
 
 There was a debate about this, a good idea but more an engineering question as opposed a science question. 
+
+- what does the acronym PADS stand for? 
+
+processing AD HOC data streams/sources
+---
+- why is this not a library? and not an extension to pandas?
+
+- how do you design fault tolerance for domain specific languages?
+
+- coming up with a grammar? concrete syntax first? or abstract syntax first? 
+
+- how do you create a comprehensive test suite? do you create tests first
+---
