@@ -30,4 +30,16 @@ processing AD HOC data streams/sources
 - coming up with a grammar? concrete syntax first? or abstract syntax first? 
 
 - how do you create a comprehensive test suite? do you create tests first
+
+- How would the parser account for incorrectly/weirdly formatted data?
+That was an important design decision we had because we did not want to assume that the data description the user would give us wasn’t a guarantee of the data set. When it detects an error, it marks the error and then keeps going (returns a metadata structure that describes the error). 
 ---
+
+### Historical/contextual questions
+- How did the hopes in the paper work out?
+    - extension of this question: “what went wrong? what went right?
+Getting adoption [of the DSL/project] is tough; there were some people using it at AT&T, etc. If we had done it in Python that probably would have been more successful; there is a lot of work to do but that isn’t really work you get rewarded for, as a researcher. we didn’t (but wanted to) make the project more available, more accessible, easy to use. There are other tools which could make a more polished version that would transfer to use, so you could do it but  just didn’t. 
+
+- Is PADS in use today?
+It is in active use; Galois is using it, DARPA too.
+
