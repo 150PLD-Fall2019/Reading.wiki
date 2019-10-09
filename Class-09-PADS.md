@@ -33,6 +33,8 @@ Writing a good data description is an iterative process: we can trial and error 
 
 There wasn't a machine learning expert on the team, so this area can be further improved.
 
+- Who is the intended user? (expert in domain or expert in writing parsers, eg)
+- What do Parsers to better?
 processing AD HOC data streams/sources
 ---
 - why is this not a library? and not an extension to pandas?
@@ -47,8 +49,7 @@ processing AD HOC data streams/sources
 
 That was an important design decision we had because we did not want to assume that the data description the user would give us wasn’t a guarantee of the data set. When it detects an error, it marks the error and then keeps going (returns a metadata structure that describes the error). 
 
-- Who is the intended user? (expert in domain or expert in writing parsers, eg)
-- What do Parsers to better?
+
 ---
 
 ### Historical/contextual questions
