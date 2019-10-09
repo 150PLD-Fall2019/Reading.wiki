@@ -46,6 +46,9 @@ processing AD HOC data streams/sources
 - How would the parser account for incorrectly/weirdly formatted data?
 
 That was an important design decision we had because we did not want to assume that the data description the user would give us wasn’t a guarantee of the data set. When it detects an error, it marks the error and then keeps going (returns a metadata structure that describes the error). 
+
+- Who is the intended user? (expert in domain or expert in writing parsers, eg)
+- What do Parsers to better?
 ---
 
 ### Historical/contextual questions
