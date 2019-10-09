@@ -1,8 +1,52 @@
 - What existing functionality or infrastructure do I want to reuse?
-- What results do I want to produce?
+  - what tools could my language extend
+- What _results_ do I want to produce?
+  - output
+    - e.g. generate another program?
+    - e.g. interactive prompt?
+    - e.g. generate an artifact?
+  - behavior
+    - modifying program (as) input
+    - modifying the world
+    - modifying the programmer
 - Who are my users?
+  - what number of user types?
+  - what is each type of user bringing?
+  - what does each type of user need?
+  - what is each type of user expecting?
+  - the technical skill level of user types?
+    - familiarity with the host language
+  - the domain familiarity of the user types?
+  - expectations of what users already know
+  - how are the types of users similar/dissimilar?
+  - how do the types of users interact?
 - Why are my users using my language?
+  - what is the state-of-the-art (common practice in the domain)
+    - how can users reuse with minimal effort their existing workflow (tools + knowledge) to use my language
+  - what is not available to users of the domain currently
+  - what are representative user cases
+  - how much time, frustration, effort can I save my users
 - What are my users able to do?
+  - What are the primitives and initial basis of my language
+  - What are my users not able to do
+    - should my language be turing-complete
+    - what features of a general purpose language do users not need to use for the domain
+  - Iterative development
+    - What happens when the user changes a program?
+
 - How can I simplify the number of features?
 - How can my language be extended?
+  - (How) Can primitives in the language be composed
+  - Can users write libraries in my language
+    - Code reuse
+      - e.g. Modules, Typeclasses , polymorphism in general
+      - Does my language provide the code reuse model?
+      - Does the host language provide the code reuse model?
+  - How can users use libraries in my language
+    - e.g. Linking
+    - filesystem and environment
+    - reuse host language import model
+    - defining your own import model
 - What optimizations can I do for domain in my language?
+  - workflow optimization
+  - code / runtime optimization
