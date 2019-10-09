@@ -6,6 +6,7 @@
 - Why is this language attractive to new users? 
 - What can my concrete syntax look like?
 - Is there an interpreter? What is the output/is it interactive?
+- Is the domain better expressed as a language or as a library?
 
 ## Different Domains 
 ### Maddie
@@ -25,3 +26,12 @@
 
 ### Harrison
 - _sorry, didn't write this down_
+
+### J.M.
+- Modifying character pronouns in books.
+
+### Nate
+- Analyzing asymptotic run-time of Haskell functions
+
+### Remmy
+- Identifying undefined behavior in C programs
