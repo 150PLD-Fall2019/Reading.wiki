@@ -21,6 +21,18 @@ There was a debate about this, a good idea but more an engineering question as o
 
 - what does the acronym PADS stand for? 
 
+- What prompted the decision to make a top-down parser?
+
+PADS lends itself to a top-down parser since parts of the data description may depend on what came before it.
+
+- How would humans write data descriptions? We may not be able to write the entire description in one go since we don't fully know what is in the grammar.
+
+Writing a good data description is an iterative process: we can trial and error and see what works and doesn't and iteratively improve on the description.
+
+- How can we apply machine learning to infer the data description?
+
+There wasn't a machine learning expert on the team, so this area can be further improved.
+
 processing AD HOC data streams/sources
 ---
 - why is this not a library? and not an extension to pandas?
