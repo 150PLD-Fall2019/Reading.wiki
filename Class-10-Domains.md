@@ -7,6 +7,10 @@
 - What can my concrete syntax look like?
 - Is there an interpreter? What is the output/is it interactive?
 - Is the domain better expressed as a language or as a library?
+- What types are there, if any?
+- What are the additional compile-time artifacts, if any?
+- What are the primitives / what is in the initial basis?
+- Is my language Turing-complete, and should it be?
 
 ## Different Domains 
 ### Maddie
@@ -35,3 +39,12 @@
 
 ### Remmy
 - Identifying undefined behavior in C programs
+
+### Chris
+- Querying over musical structures, specifically chords / harmonic properties
+
+### Jake
+- Quantum programming
+
+### Yash
+- Visualizing code / data structure interaction
