@@ -8,12 +8,14 @@
 
 ### Disadvantages
 - Writing efficient code in the Java Virtual Machine is tricky
-- Big language; a lot to learn
+- Big language; a lot to learn; need to know Scala, or at least how to set up the environment using JVM
 - Crazy syntax magic in Scala that is difficult if you don't know it already
 
 ## Describe OptiML's type system. How does it contribute to the goals of the language?
 - 3 Types - Vector, Matrix, Graph
 - Subtypes (eg image, training set, etc.) allow for optimized code to be created from the expected use cases of Scala (ie common ML algorithm domains)
+- Can write polymorphic code that works on all 3 types
+- Can make some assumptions in use case & optimize based on these assumptions (i.e. sequential access of data will occur much more frequently than random access)
 
 ## Describe OptiML's runtime system. How does it contribute to the goals of the language?
 - Uses Delite as runtime system
@@ -25,6 +27,8 @@
 - Yes - though the language is relatively compact, additional libraries could reduce errors in code
 - There are only so many ways to implement the most common ML algorithms, so it would make some sense to provide libraries providing access to efficient implementations of these common algorithms.
 - As for tool support, given the small size of the language, it makes sense to provide tools (e.g. visualization like that provided by TensorFlow, other compile-time artifacts based on the abstract reasoning possible over the small set of values / data structures / control structures.)
+- It would be nice to have tools equivalent to Python's numpy or pandas libraries that help import data, clean data, and look at data so that the users wouldn't have to do it themselves in Scala
+- It would also be nice to have some idea of resource consumption and perhaps some capability in resource management
 
 ## To what extent is OptiML a DSL?
 - OptiML programs are valid Scala programs - this language is essentially a Scala library of datatypes and predefined functions plus a compiler extension. No new syntax is introduced for OptiML. 
@@ -34,6 +38,8 @@
 - Why didn't you evaluate usability?
 - How do Machine Learning algorithms written in OptiML compare to Python or R?
 - The performance metrics weren't really robust; could have been done much better (not really sufficient to have like 9 programs & take arithmetical means.)
+- Sometimes OptiML can't generate algorithms in certain target languages but it's unclear which can't be generated on which language
+- It would be nice to have a full run-through of some general use cases from start to finish
 
  
 Manager: 	JhingShe
