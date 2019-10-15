@@ -25,3 +25,4 @@
 
 ## What questions or feedback do you have for the authors?
 - Why did the authors choose Scala? R is a more typical choice for Machine Learning, so what are the perks of Scala that made it a better choice?
+- Why didn't you evaluate usability?
