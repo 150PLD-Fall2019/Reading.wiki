@@ -3,7 +3,7 @@
 ## What are the advantages/disadvantages of embedding OptiML in Scala?
 ### Advantages
 - Fairly easy functional language to use for writing ML languages
-- 
+
 ### Disadvantages
 - Writing efficient code in the Java Virtual Machine is tricky
 
@@ -18,6 +18,9 @@
 - Delite chooses what piece of hardware to run the algorithm with based on size of dataset and hardware availability
 
 ## Does OptiML have (or could it benefit from) OptiML-specific libraries? ...OptiML-specific tool support?
+- Yes - though the language is relatively compact, additional libraries could reduce errors in code
 
 ## To what extent is OptiML a DSL?
+- OptiML programs are valid Scala programs - this language is essentially a Scala library of datatypes and predefined functions plus a compiler extension. No new syntax is introduced for OptiML. 
+
 ## What questions or feedback do you have for the authors?
