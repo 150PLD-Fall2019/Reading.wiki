@@ -29,7 +29,7 @@
 - How do Machine Learning algorithms written in OptiML compare to Python or R?
 
  
-Manager: 	JhingShe
+Manager: 	JingQi
 Ambasador: 	JM
 Scribe: 	Jared
 
