@@ -27,3 +27,40 @@
 - Why did the authors choose Scala? R is a more typical choice for Machine Learning, so what are the perks of Scala that made it a better choice?
 - Why didn't you evaluate usability?
 - How do Machine Learning algorithms written in OptiML compare to Python or R?
+
+ 
+Manager: 	JhingShe
+Ambasador: 	JM
+Scribe: 	Jared
+
+ ## What are the advantages/disadvantages of embedding OptiML in Scala?
+
+ * Get to use things that scala has without having to know scala.
+
+ * Has DSL embedding features
+
+ ## Describe OptiML's type system. How does it contribute to the goals of the language?
+
+ * There's matrices, vectors, graphs, numbers.
+
+ * Because operations are restricts to these types, we are well suited to optimize and parallelize. 
+
+ * Memory access patterns are well defined. 
+
+ ## Describe OptiML's runtime system. How does it contribute to the goals of the language?
+
+ * Based on resources it has, the shape and size of the data and the hardware it makes good choices to get better performance.
+
+ * It is able to use Delite. Don't reinvent the wheel. 
+
+ ## Does OptiML have (or could it benefit from) OptiML-specific libraries? ...OptiML-specific tool support?
+ 
+ * It could benefit from common ML libraries, for those algorithms which could be implemented in it.
+
+ ## To what extent is OptiML a DSL?
+
+ * It allows arbitary complicated statements.
+
+ ## What questions or feedback do you have for the authors?
+
+ * Can you do decision trees? Would they be faster?
