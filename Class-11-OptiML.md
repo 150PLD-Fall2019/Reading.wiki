@@ -1,10 +1,23 @@
 # OptiML
 
 ## What are the advantages/disadvantages of embedding OptiML in Scala?
+### Advantages
+- Fairly easy functional language to use for writing ML languages
+- 
+### Disadvantages
 - Writing efficient code in the Java Virtual Machine is tricky
 
 ## Describe OptiML's type system. How does it contribute to the goals of the language?
+- 3 Types - Vector, Matrix, Graph
+- Subtypes (eg image, training set, etc.) allow for optimized code to be created from the expected use cases of Scala (ie common ML algorithm domains)
+
 ## Describe OptiML's runtime system. How does it contribute to the goals of the language?
+- Uses Delite as runtime system
+- Delite will choose whether to run C++, CUDA, or Scala code based on which is fastest
+- Numerous other optimizations help create efficient code - user has choice to sacrifice accuracy or determinism for better efficiency
+- Delite chooses what piece of hardware to run the algorithm with based on size of dataset and hardware availability
+
 ## Does OptiML have (or could it benefit from) OptiML-specific libraries? ...OptiML-specific tool support?
+
 ## To what extent is OptiML a DSL?
 ## What questions or feedback do you have for the authors?
