@@ -3,9 +3,13 @@
 ## What are the advantages/disadvantages of embedding OptiML in Scala?
 ### Advantages
 - Fairly easy functional language to use for writing ML languages
+- Scala is very pipeline oriented; makes the DSL embedding process nice for implementors
+- Runs on the JVM; makes things portable by default
 
 ### Disadvantages
 - Writing efficient code in the Java Virtual Machine is tricky
+- Big language; a lot to learn
+- Crazy syntax magic in Scala that is difficult if you don't know it already
 
 ## Describe OptiML's type system. How does it contribute to the goals of the language?
 - 3 Types - Vector, Matrix, Graph
@@ -19,6 +23,8 @@
 
 ## Does OptiML have (or could it benefit from) OptiML-specific libraries? ...OptiML-specific tool support?
 - Yes - though the language is relatively compact, additional libraries could reduce errors in code
+- There are only so many ways to implement the most common ML algorithms, so it would make some sense to provide libraries providing access to efficient implementations of these common algorithms.
+- As for tool support, given the small size of the language, it makes sense to provide tools (e.g. visualization like that provided by TensorFlow, other compile-time artifacts based on the abstract reasoning possible over the small set of values / data structures / control structures.)
 
 ## To what extent is OptiML a DSL?
 - OptiML programs are valid Scala programs - this language is essentially a Scala library of datatypes and predefined functions plus a compiler extension. No new syntax is introduced for OptiML. 
@@ -27,9 +33,10 @@
 - Why did the authors choose Scala? R is a more typical choice for Machine Learning, so what are the perks of Scala that made it a better choice?
 - Why didn't you evaluate usability?
 - How do Machine Learning algorithms written in OptiML compare to Python or R?
+- The performance metrics weren't really robust; could have been done much better (not really sufficient to have like 9 programs & take arithmetical means.)
 
  
-Manager: 	Jingqi
+Manager: 	JhingShe
 Ambasador: 	JM
 Scribe: 	Jared
 
