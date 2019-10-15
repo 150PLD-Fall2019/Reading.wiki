@@ -24,3 +24,4 @@
 - OptiML programs are valid Scala programs - this language is essentially a Scala library of datatypes and predefined functions plus a compiler extension. No new syntax is introduced for OptiML. 
 
 ## What questions or feedback do you have for the authors?
+- Why did the authors choose Scala? R is a more typical choice for Machine Learning, so what are the perks of Scala that made it a better choice?
