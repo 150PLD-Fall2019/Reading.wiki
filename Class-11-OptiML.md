@@ -71,3 +71,31 @@ Scribe: 	Jared
  ## What questions or feedback do you have for the authors?
 
  * Can you do decision trees? Would they be faster?
+
+Benefits of embedding in Scala:
+ - Historically used with NLP and ML
+ - Steal Scala compiler's optimizations
+
+Disadvantages:
+ - Using the entire JVM for a language with a limited #
+   of features
+
+Type: 
+ - Fundamental base types: Graph, Matrix, Vector
+ - All three are very parallelizable
+ - ML algorithms are largely made up of these three types
+
+Runtime system:
+ - Runtime is able to decide which result 
+   will be fastest on given architecture. 
+
+OptiML-specific libraries:
+ -  Paper doesn't discuss library support in detail
+
+OptiML a DSL?:
+ - Even though it uses Scala's concrete syntax, it can compiled
+   differently
+
+Questions:
+ - What makes OptiML a DSL and not a framework
+
