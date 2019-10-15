@@ -10,3 +10,9 @@ update n m = do
     LamE [TupP vars, VarP varname] $
      TupE (map VarE (take m tupNames) ++ (varname : (drop tupNames)))
 ```
+Notes:
+Alternative last line:
+```
+    TupE $ setAt (VarE <$> tupNames) m (VarE varname)
+```
+Where setAt is a helper function that takes in a list, an index, and new element to set at the index.
