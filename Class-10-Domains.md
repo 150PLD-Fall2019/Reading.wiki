@@ -11,6 +11,7 @@
 - What are the additional compile-time artifacts, if any?
 - What are the primitives / what is in the initial basis?
 - Is my language Turing-complete, and should it be?
+- What are my users able to do? Can they define new abstractions?
 
 ## Different Domains 
 ### Maddie
@@ -48,3 +49,6 @@
 
 ### Yash
 - Visualizing code / data structure interaction
+
+### Jingqi
+- Text adventure games
