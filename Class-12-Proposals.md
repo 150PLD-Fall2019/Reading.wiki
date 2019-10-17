@@ -37,7 +37,7 @@
 - How will users use your eDSL?
 - How does your eDSL work?
 
-## Useful Threads: Mert, David, Remmy
+## Useful Threads: Long, Dana, Jake
 
 - What are the limitations of the language (to better scope out the project)?
 - What can't users do?
