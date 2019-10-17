@@ -5,6 +5,7 @@
 ## Class Discussion
 - Is my writing clear? Are there any phrases or terms that should be clarified?
 - What is the difference between what you're making and the other solutions that already exist?
+- What is the difference between what you're making and what the host language can do?
 - Don't give value judgement on the problem trying to solved.
 - Does your language stand alone? Are there outside dependencies?
 - What does the end user flow look like?
@@ -26,3 +27,12 @@
 - Is it useful to my audience?
 - Have you heard of any other solutions to the problem?
 - Is the scope of what my language can and cannot do clearly defined?
+
+## Useful Threads: Mert, David, Remmy
+
+- What's the minimum viable product?
+- What are the advantages of writing in your eDSL over writing in the host language?
+- What are the advantages of writing in your eDSL over using existing tools?
+- What are the user inputs, program outputs?
+- How will users use your eDSL?
+- How does your eDSL work?
