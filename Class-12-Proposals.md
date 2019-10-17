@@ -36,3 +36,13 @@
 - What are the user inputs, program outputs?
 - How will users use your eDSL?
 - How does your eDSL work?
+
+## Useful Threads: Mert, David, Remmy
+
+- What are the limitations of the language (to better scope out the project)?
+- What can't users do?
+- How does this differ from existing solutions, if any?
+- What should be delegated to compile- or run-time?
+- What should be the concrete syntax of the program, and what benefits will it provide?
+- What should the underlying representation be (we touched on this in the last homework by implementing toy programs)?
+- How should the program handle I/O (ie. is it allowed)?
