@@ -49,7 +49,51 @@
 
 
 
+How is Latte embedded in Julia?
+- Is Latte really a language? 
+   Uses Julia syntax
+   A few ADTs are supplied, but the user has to do everything themself
+   Requires users to be familiar with Julia already
+   Compared to OptiML where front end was tailored to backend,
+     Latte doesn't restrict users as much
+    
+- Latte's type system
+   Provides abstraction for neural networks
+   More specific than general purpose type system, 
+     allows for further optimization
+   
+- Latte's compiler 
+   Language doesn't provide benefits outside of compiler optimizations
+   Not leveraging potential users' prior knowledge about ML implementations
 
+- Latte's runtime system
+   Does the user have control over the runtime? 
+   NPI for cross-cluster data parallelism, didn't go into detail
+      
+- Evaluation of Latte
+   They could have compared Latte performance to a GPU
+      Show something that alternatives can't do that Latte can
+      Not sold on using Latte over another library 
+   Lack of user studies in evaluation 
+   Didn't explain how they got results of workloads
+   Lacked details about their testing model, were the results from
+     training or classification? (not enough details to reproduce results)
+   First mover advantage - hard for newcomers like Latte to compete with
+     incubments
+   Python sk provides an "all-in-one" solution, researcher only needs to learn
+     Python
+   Compare to another Julia solution and Caffe, why not compare to Python? 
+   How does Latte convince potential users to "jump ship"?   
+
+- Latte compared to OptiML
+   OptiML compares to C++ and MatLab - real alternatives in the ML space
+   Solving similar problems of describing ML models and abstracting 
+     implementations
+   OptiML more general, can do other stuff like k-nearest neighbors
+   OptiML more powerful due to lightweight modular staging (all metaprogramming)
+     
+   
+    
 
 
 
