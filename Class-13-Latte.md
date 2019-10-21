@@ -48,7 +48,7 @@
 
 
 
-#Latte Analysis
+# Latte Analysis
 - How is Latte embedded in Julia?
 
 Is Latte really a language?
