@@ -1,7 +1,7 @@
 # Latte
 
 
-How is Latte embedded in Julia?
+## How is Latte embedded in Julia?
 - Latte seems to be basically just a Julia library
 - It is implemented as an “extension” to Julia (adding syntax to the host language); “embedding” would be if you DSL’s compile time can interact with the host’s compiler
 
