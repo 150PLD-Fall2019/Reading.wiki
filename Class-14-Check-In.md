@@ -49,7 +49,7 @@
 - Pure = not wrapped in a monad/no side effects 
 - What's the difference between do notation and =>> (besides syntax)?
 
-#### Learning from classmates experience:
+#### Learning from classmates' experiences:
 
 - Can analyze input at compile time to take advantage of TH
 - `lift` is used to go from Haskell to TH expression language
