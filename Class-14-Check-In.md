@@ -30,3 +30,13 @@
   - Categorizing activity (Lab) to apply between examples and projects
   - How does the user interact with these programs
 - special topic: repling a eDSL
+
+# Small Group Notes
+
+## Harrison, Nate, Chris
+
+- Regardless of domain, it's really challenging to come up with representations that are appropriate and subsequently canonicalize / normalize if appropriate.
+- Template Haskell is a _mess_:
+  - Documentation is really lacking and it's difficult to find answers to 'weird' questions
+  - Quasiquoting to produce top-level declarations is really strange
+  - The `Q` monad supports a certain level of state management, but it's strange and poorly documented
