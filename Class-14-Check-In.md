@@ -40,3 +40,16 @@
   - Documentation is really lacking and it's difficult to find answers to 'weird' questions
   - Quasiquoting to produce top-level declarations is really strange
   - The `Q` monad supports a certain level of state management, but it's strange and poorly documented
+
+## Jinqi, Patrick, and Maddie Discussion:
+
+#### Do notation 
+- Name -> Action
+- Actions have side effects
+- Pure = not wrapped in a monad/no side effects 
+- What's the difference between do notation and =>> (besides syntax)?
+
+#### Learning from classmates experience:
+
+- Can analyze input at compile time to take advantage of TH
+- `lift` is used to go from Haskell to TH expression language
