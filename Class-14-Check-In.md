@@ -1,1 +1,32 @@
-#Check In
+# Check In
+- Rules of do and the `<-` (>>=)
+  - how does it decide which bind to use ~ and what "m" to wrap a value in
+- How template haskell is wonk (jank) 
+  - documentation is bad :( 
+  - use of [| |] at top level declarations
+    - don't need $ for top level declaration splices
+    - [| |] :: Q Exp
+       - also [e| |]
+    - [d| |] :: Q [Dec]
+    - [p| |] :: Q Pat
+    - [t| |] :: Q Type
+  - Lift Typeclass
+    - instances for things we'd think would be nice (th-orphans)
+      - Name, Exp, Dec
+    - [| e |]
+      - e :: (Lift t) => t
+  - more examples that cover
+    - canonical use cases of QuasiQuoter and TemplateHaskell
+    - can I use haskell I parse in my QuasiQuoter
+      - haskell-src-ext and parsec have parsers for you to use
+    - Representing computation as an AST as an algebraic data type
+    - generate runtime code example
+    - interactive code example
+  - Compile time vs RunTime
+    - when the metaprogramming comes in
+      - when do we need to generate code
+      - why can't I (when can I) Lift (IO ())
+    - ic08 in Exemplars
+  - Categorizing activity (Lab) to apply between examples and projects
+  - How does the user interact with these programs
+- special topic: repling a eDSL
