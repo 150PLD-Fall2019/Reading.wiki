@@ -10,8 +10,14 @@
 - C is imperative
 ### Disadvantages 
 - C lacks pattern matching
+- Users may accidentally code in C accidentally
 
 ## Describe ESP's type system. How does it contribute to the goals of the language? Is the language type safe ? Why or why not?
+- Basic types and records
+- Type inferencing, seems kind of functional
+- Less code is needed to dissect types because union allows for pattern matching
+- It is type safe to a certain extent. It uses dispatch and pattern matching 
+- “All processes and channels are known at compile time”(312)
 
 ## Does ESP have a runtime system? If so, what does it do?
 - ESP's runtime system is a result of compiling to C code, the result of which is then compiled, producing an overall runtime system for the ESP and C code. ESP does not have a runtime separate from the C runtime. 
@@ -19,8 +25,13 @@
 ## Does ESP have or could it benefit from ESP-specific libraries? Explain.
 
 ## To what extend is ESP a DSL?
+- Very much a DSL
+- Very not general purpose, no functions just processes
+- Very specific domain
 
 ## Why does ESP translate a high-level representation of ESP programs into SPIN rather than a lower-level version that arises through the ESP compilation process?
+- They are translating the AST into a verifier that can much more quickly catch bugs
+- Less states to deal with
 
 ## Why does the ESP compiler perform standard compiler optimizations like dead-code elimination when the resulting C code is going to be passed to a C compiler?
 
