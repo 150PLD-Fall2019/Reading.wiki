@@ -4,10 +4,11 @@
 ## How is Latte embedded in Julia?
 - Latte seems to be basically just a Julia library
 - It is implemented as an “extension” to Julia (adding syntax to the host language); “embedding” would be if you DSL’s compile time can interact with the host’s compiler
-
+- Latte does more than (most) libraries, because it has a role in the compilation phase of the code. It optimizations computations based on the hardware.
 
 ## Describe Latte’s type system. How does it contribute to the goals of the language?
 - Wanted new syntax to match the terminology used in DNN (neuron, ensemble, etc.)
+- The use of "ensembles" in the type system may detract from the simplicity of the type system, because it is not immediately clear how they relate to layers (eg. could they talked about abstract layers, in the same way that they talk about abstract neurons?)
 
 ## Describe Latte’s compiler. How does it contribute to the goals of the language?
 - Does static analysis to apply optimizations (which need to be done at compile time, aka out of scope for a simple library implementation)
@@ -19,6 +20,8 @@
 - They evaluated their DSL on Intel hardware with certain benchmarks
 - Doesn't really seem to be enough to convince anyone, as no one really uses it
     - What’s more, they evaluated their DSL on their own hardware and made the language optimised for a very niche subset of hardware (Intel Xeon Phi being used in a supercomputer)
+- On the other hand, most other papers evaluated their languages on a single piece of hardware, so it is in keeping with the field standards.
+- They didn't concretely test the usability of their language, from a user's standpoint.
 
 ## Compare and contrast Latte and OptiML. Do they solve similar problems? Why would I use one over the other?
 
@@ -29,6 +32,7 @@
 
 *Latte:*
 - Targeting supercomputers (which aren’t running Java)
+    - [Note: They seem to be targeting accelerators rather than supercomputers, and their purpose is to adapt the output code based on available hardware]
 - Host language: Julia (as opposed to Scala for OptiML)
 
 ## Do they solve similar problems?
