@@ -19,7 +19,7 @@
 
   ```haskell
   class Functor f where
-    fmap :: f a -> (a -> b) -> f b
+    fmap :: (a -> b) -> f a -> f b
   ```
 
 - Parametric Polymorphism
