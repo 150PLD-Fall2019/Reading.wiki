@@ -25,56 +25,57 @@
 ## Why does the ESP compiler perform standard compiler optimizations like dead-code elimination when the resulting C code is going to be passed to a C compiler?
 
 
-
 Jared: Scribe
-Mert
-Patrick
-Remy
+Mert: Amb
+Patrick: Amb
+Remy: Manager
 
-What are event driven state machines and how do they work? Why are they used to program firmware?
+### What are event driven state machines and how do they work? Why are they used to program firmware?
 
-•	Messages change state in the DFA. (Possibly NFA)
-•	Devices with limited performance require high performance code.
-•	Concurrent code gets interleaved with logic code and it’s hard to reason about.
-•	Allow separation of concerns. 
+*	Messages change state in the DFA. (Possibly NFA)
+*	Devices with limited performance require high performance code.
+*	Concurrent code gets interleaved with logic code and it’s hard to reason about.
+*	Allow separation of concerns. 
 
-What are the advantages and disadvantages of a c-like syntax?
+### What are the advantages and disadvantages of a c-like syntax?
 
-•	People only code firmware in C because of performance and site optimizations
-•	User familiarity with C. No one is going to be in the job and not know C. 
-•	Existing code base / implementations of tools
-•	Most control over devices.
+*	People only code firmware in C because of performance and site optimizations
+*	User familiarity with C. No one is going to be in the job and not know C. 
+*	Existing code base / implementations of tools
+*	Most control over devices.
 
-Describe ESP type system. How does it contribute to the goals of the language? Is it type safe?
+### Describe ESP type system. How does it contribute to the goals of the language? Is it type safe?
 
-•	Type safe.
-•	Because they take away your ability to talk about pointers it makes it easier.
-•	Group began /rant about javascript with other group at this point.
+*	Type safe.
+*	Because they take away your ability to talk about pointers it makes it easier.
+*	Group began /rant about javascript with other group at this point.
 
-Does ESP have a runtime system?
+### Does ESP have a runtime system?
 
-•	No. Just gives you C and something for SPIN.
+*	No. Just gives you C and something for SPIN.
 
-Does ESP or could it benefit from ESP specific libraries?
+### Does ESP or could it benefit from ESP specific libraries?
 
-•	I don’t think so. Maintain the abstraction. 
-•	Group /rant restarted about javascript. 
-•	Another group joined /rant about javascript. 
+*	I don’t think so. Maintain the abstraction. 
+*	Group /rant restarted about javascript. 
+*	Another group joined /rant about javascript. 
 
 
-To what extent is ESP a DSL?
+### To what extent is ESP a DSL?
 
-•	Yes. It lets you do less work. It generates two different things (C, and SPIN). 
-•	It’s more of a DSL than LATTE and OPTIML.
-•	The abstraction takes things away.
+*	Yes. It lets you do less work. It generates two different things (C, and SPIN). 
+*	It’s more of a DSL than LATTE and OPTIML.
+*	The abstraction takes things away.
 
-Why does ESP translated high level stuff to SPIN? 
+### Why does ESP translated high level stuff to SPIN? 
 
-•	Low level stuff would cause state space explosion and would make SPIN unable to check things.
+*	Low level stuff would cause state space explosion and would make SPIN unable to check things.
 
-Why does ESP complier perform standard compiler optimization when the code is already going to be passed to a C compiler? 
+### Why does ESP complier perform standard compiler optimization when the code is already going to be passed to a C compiler? 
 
-•	To make it easier to SPIN? 
+*	To make it easier to SPIN? 
+
+
 
 
 
