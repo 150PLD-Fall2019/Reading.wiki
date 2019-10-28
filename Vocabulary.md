@@ -18,9 +18,8 @@
   A specification of methods a datatype must offer to be included in the class. For example:
 
   ```haskell
-  class Mammal a where
-    isWarmBlooded :: a -> Bool
-    isInternallyGestating :: a -> Bool
+  class Functor f where
+    fmap :: f a -> (a -> b) -> f b
   ```
 
 - Parametric Polymorphism
