@@ -15,6 +15,7 @@ Or, for a more complex example, akin to the one from class,
        return $ ExpWrapper e
 
 Otherwise, you can specify a similar function to `liftEither` using MonadFail:
+    
     failEither :: (Monad m) => Either String a -> m a
     failEither (Left err) = fail err
     failEither (Right a)  = return a
