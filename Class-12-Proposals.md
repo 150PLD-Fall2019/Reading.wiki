@@ -46,3 +46,10 @@
 - What should be the concrete syntax of the program, and what benefits will it provide?
 - What should the underlying representation be (we touched on this in the last homework by implementing toy programs)?
 - How should the program handle I/O (ie. is it allowed)?
+
+## Useful Threads: Harrison, Jared, Jingqi
+
+- Given the description of problem space, how can you scope down? (be specific)
+- What are concrete things users can do in your language? (give examples, especially that show improvement over existing technology)
+- Related to giving concrete examples - why should the user use your language over existing technology? What does your DSL bring to the table as a language?
+- Clarification of terminology/explanation of basis is useful so the reader knows what you're talking about
