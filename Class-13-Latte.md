@@ -3,6 +3,7 @@
 
 ## How is Latte embedded in Julia?
 - Latte seems to be basically just a Julia library
+- Specifically it is built on top of the parallel accelerator Julia package
 - It is implemented as an “extension” to Julia (adding syntax to the host language); “embedding” would be if you DSL’s compile time can interact with the host’s compiler
 - Latte does more than (most) libraries, because it has a role in the compilation phase of the code. It optimizations computations based on the hardware.
 
@@ -15,6 +16,7 @@
 
 ## Describe Latte’s runtime system. how does it contribute to the goals of the language?
 - data parallelism
+- this is achieved through fancy Intel processors, as Latte is optimized for those processors
 
 ## How did Latte’s authors evaluate Latte? Is it enough to convince a user to use Latte?
 - They evaluated their DSL on Intel hardware with certain benchmarks
@@ -22,6 +24,7 @@
     - What’s more, they evaluated their DSL on their own hardware and made the language optimised for a very niche subset of hardware (Intel Xeon Phi being used in a supercomputer)
 - On the other hand, most other papers evaluated their languages on a single piece of hardware, so it is in keeping with the field standards.
 - They didn't concretely test the usability of their language, from a user's standpoint.
+- This lack of evaluation of usability is consistent with their failure to specify who the users are supposed to be
 
 ## Compare and contrast Latte and OptiML. Do they solve similar problems? Why would I use one over the other?
 
@@ -36,7 +39,7 @@
 - Host language: Julia (as opposed to Scala for OptiML)
 
 ## Do they solve similar problems?
-- Yes, however OptiML is more general use than Latte
+- Yes, however OptiML is more general use than Latte, in that it can implement other ML algorithms besides neural networks
 
 ## Why would I use one over the other?
 - *Use Latte:* 
