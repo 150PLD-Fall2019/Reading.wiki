@@ -19,7 +19,7 @@
 ## What features of the language contribute to a race-free semantics?
 
 - Frenetic squashes extraneous packets, which is something Nox cannot do as it does not have the semantic information Frenetic does
-
+- Provides functional reactive programming
 - Event streams
 
 ## What is Frenetic's cost model? What features of the language enable this cost model?
