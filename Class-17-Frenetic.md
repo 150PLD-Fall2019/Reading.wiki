@@ -65,3 +65,7 @@ Feature
 ## Do you think it is easier to write programs in Frenetic than Nox? Why or why not?
 
 - Yes; the abstractions are much clearer and match our cognitive models of network programming better. Though this is subjective, since it might be necessary to have the low-level control of OpenFlow & Nox
+- ability to compose might scare people more than other languages
+- Frenetic abstracts away 2-tier structure
+- Less verbose than Nox
+- We may be trading off speed (ie when using wildcard rules) and expressibility
