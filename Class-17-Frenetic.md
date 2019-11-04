@@ -16,6 +16,10 @@
 
 ## How did the authors evaluate their language? How could the evaluation be improved?
 
+- They could have had someone not on the team try to write something in the language (novice, someone in the field, literally anybody else)
+- They did some benchmarking: pretty middle of the road compared to other languages; better than NOX
+- Didn't compare themselves to any other languages in the domain
+
 ## What are the advantages and disadvantages of embedding Frenetic in Python?
 
 ### Advantages
@@ -32,7 +36,6 @@
 - (Potentially) slow
 - No static analysis
 - It seems no avoiding overhead of Python as the controller (NOTE: Modern Frenetic can target native machine code via OCAML)
-- It's less adoptable now that it's in OCAML
 
 ## Describe Frenetic's runtime system? Which goals does it contribute to, and how?
 
