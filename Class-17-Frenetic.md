@@ -2,11 +2,11 @@
 
 ## What abstractions and features does Frenetic provide?
 
-- Lambdas and lambda composition
-      * λhaters.dab haters
-- Provides abstraction from composition
-- Doesn't provide pattern matching that isn't in OpenFlow
-- Frenetic Query Syntax can also be used to analyze runtime behavior of Frenetic program
+* Lambdas and lambda composition
+   * λhaters.dab haters
+* Provides abstraction from composition
+* Doesn't provide pattern matching that isn't in OpenFlow
+* Frenetic Query Syntax can also be used to analyze runtime behavior of Frenetic program
 
 ## What features of the language contribute to compositionality?
 
