@@ -10,7 +10,7 @@
 ## What features of the language contribute to compositionality?
 
 - Provides a set of combinators for queries
-- Being functional 👍
+- Being functional 😍😍😍
 - Rules didn't intefere with each other
 - Read-only view of network
 - Similar ideas to SQL
