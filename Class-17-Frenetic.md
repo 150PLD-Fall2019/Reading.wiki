@@ -5,6 +5,7 @@
 ## What features of the language contribute to compositionality?
 
 - Provides a set of combinators for queries
+- Being functional 👍
 
 ## What features of the language contribute to a race-free semantics?
 
