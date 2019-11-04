@@ -11,6 +11,8 @@ abstractions
 
 ## What features of the language contribute to compositionality?
 
+The language is entirely designed around composable (monadic?) functions!
+
 ## What features of the language contribute to a race-free semantics?
 
 ## What is Frenetic's cost model? What features of the language enable this cost model?
