@@ -7,6 +7,9 @@
 * Provides abstraction from composition
 * Doesn't provide pattern matching that isn't in OpenFlow
 * Frenetic Query Syntax can also be used to analyze runtime behavior of Frenetic program
+- High-level filtering
+- Packet forwarding (flood/controller)
+- Race-free
 
 ## What features of the language contribute to compositionality?
 
@@ -40,6 +43,10 @@
 - Good use of OOP design
 - It promotes adoption.
 - It promotes adoption.
+- High-level
+- Cross-platform
+- Don't care about hardware
+- Python scripting is pseudocodey
 
 ### Disadvantages
 
