@@ -2,6 +2,16 @@
 
 ## What abstractions and features does Frenetic provide?
 
+Abstraction
+- an interface on top of OpenFlow/NOX
+- hardware independent
+- single tier programming in a 2-tier system
+- automatically detects race conditions
+
+Feature
+- composability
+- querying, policy management
+
 - Composable
 - Query syntax
 - High-level filtering
