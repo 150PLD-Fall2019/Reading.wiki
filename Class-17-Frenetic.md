@@ -32,6 +32,7 @@
 - (Potentially) slow
 - No static analysis
 - It seems no avoiding overhead of Python as the controller (NOTE: Modern Frenetic can target native machine code via OCAML)
+- It's less adoptable now that it's in OCAML
 
 ## Describe Frenetic's runtime system? Which goals does it contribute to, and how?
 
