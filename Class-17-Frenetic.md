@@ -1,6 +1,13 @@
 # Frenetic
 
-## What ###### abstractions # and #### features ### does ##### Frenetic ###### provide?
+## What
+######
+abstractions
+# and
+#### features
+### does
+##### Frenetic
+###### provide?
 
 ## What features of the language contribute to compositionality?
 
