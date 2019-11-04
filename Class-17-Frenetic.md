@@ -2,16 +2,39 @@
 
 ## What abstractions and features does Frenetic provide?
 
-### What features of the language contribute to compositionality?
+## What features of the language contribute to compositionality?
 
-#### What features of the language contribute to a race-free semantics?
+- Provides a set of combinators for queries
 
-##### What is Frenetic's cost model? What features of the language enable this cost model?
+## What features of the language contribute to a race-free semantics?
 
-###### How did the authors evaluate their language? How could the evaluation be improved?
+- Frenetic squashes extraneous packets, which is something Nox cannot do as it does not have the semantic information Frenetic does
 
-##### What are the advantages and disadvantages of embedding Frenetic in Python?
+- Event streams
 
-#### Describe Frenetic's runtime system? Which goals does it contribute to, and how?
+## What is Frenetic's cost model? What features of the language enable this cost model?
 
-### Do you think it is easier to write programs in Frenetic than Nox? Why or why not?
+## How did the authors evaluate their language? How could the evaluation be improved?
+
+## What are the advantages and disadvantages of embedding Frenetic in Python?
+
+### Advantages
+
+- It's Python!
+- Familiar syntax
+- Good use of OOP design
+
+### Disadvantages
+
+- It's Python!
+- (Potentially) slow
+- No static analysis
+- It seems no avoiding overhead of Python as the controller (NOTE: Modern Frenetic can target native machine code via OCAML)
+
+## Describe Frenetic's runtime system? Which goals does it contribute to, and how?
+
+- Contributes to dealing with potential race conditions (e.g. with event streams)
+
+## Do you think it is easier to write programs in Frenetic than Nox? Why or why not?
+
+- Yes; the abstractions are much clearer and match our cognitive models of network programming better. Though this is subjective, since it might be necessary to have the low-level control of OpenFlow & Nox
