@@ -64,6 +64,10 @@ Feature
 
 ## Describe Frenetic's runtime system? Which goals does it contribute to, and how?
 
+- Frenetic is on top of Nox, and compiles down to Nox
+- The runtime system seems to be an intermediary between Frenetic and Nox
+
+
 - Contributes to dealing with potential race conditions (e.g. with event streams)
 
 ## Do you think it is easier to write programs in Frenetic than Nox? Why or why not?
