@@ -14,4 +14,7 @@
 
 ## Describe Frenetic's runtime system? Which goals does it contribute to, and how?
 
+The paper does not describe the runtime system in any way
+
+
 ## Do you think it is easier to write programs in Frenetic than Nox? Why or why not?
