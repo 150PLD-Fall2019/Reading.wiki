@@ -2,6 +2,12 @@
 
 ## What abstractions and features does Frenetic provide?
 
+- Composable
+- Query syntax
+- High-level filtering
+- Packet forwarding (flood/controller)
+- Race-free
+
 ## What features of the language contribute to compositionality?
 
 - Provides a set of combinators for queries
