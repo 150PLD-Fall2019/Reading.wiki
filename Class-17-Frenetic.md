@@ -2,21 +2,10 @@
 
 ## What abstractions and features does Frenetic provide?
 
-Abstraction
-- an interface on top of OpenFlow/NOX
-- hardware independent
-- single tier programming in a 2-tier system
-- automatically detects race conditions
-
-Feature
-- composability
-- querying, policy management
-
-- Composable
-- Query syntax
-- High-level filtering
-- Packet forwarding (flood/controller)
-- Race-free
+- Lambdas and lambda composition
+- Provides abstraction from composition
+- Doesn't provide pattern matching that isn't in OpenFlow
+- Frenetic Query Syntax can also be used to analyze runtime behavior of Frenetic program
 
 ## What features of the language contribute to compositionality?
 
@@ -40,10 +29,6 @@ Feature
 - They could have had someone not on the team try to write something in the language (novice, someone in the field, literally anybody else)
 - They did some benchmarking: pretty middle of the road compared to other languages; better than NOX
 - Didn't compare themselves to any other languages in the domain
-- implemented programs in both Frenetic and Nox, and compared them based on benchmarks
-- used different packet policies to benchmark
-- evaluate usability through lines of code, although subjective
-
 
 ## What are the advantages and disadvantages of embedding Frenetic in Python?
 
@@ -64,16 +49,8 @@ Feature
 
 ## Describe Frenetic's runtime system? Which goals does it contribute to, and how?
 
-- Frenetic is on top of Nox, and compiles down to Nox
-- The runtime system seems to be an intermediary between Frenetic and Nox
-
-
 - Contributes to dealing with potential race conditions (e.g. with event streams)
 
 ## Do you think it is easier to write programs in Frenetic than Nox? Why or why not?
 
 - Yes; the abstractions are much clearer and match our cognitive models of network programming better. Though this is subjective, since it might be necessary to have the low-level control of OpenFlow & Nox
-- ability to compose might scare people more than other languages
-- Frenetic abstracts away 2-tier structure
-- Less verbose than Nox
-- We may be trading off speed (ie when using wildcard rules) and expressibility
