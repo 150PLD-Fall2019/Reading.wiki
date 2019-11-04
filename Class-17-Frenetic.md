@@ -1,18 +1,17 @@
 # Frenetic
 
 ## What abstractions and features does Frenetic provide?
-High-level abstractions for describing networks
 
-## What features of the language contribute to compositionality?
+### What features of the language contribute to compositionality?
 
-## What features of the language contribute to a race-free semantics?
+#### What features of the language contribute to a race-free semantics?
 
-## What is Frenetic's cost model? What features of the language enable this cost model?
+##### What is Frenetic's cost model? What features of the language enable this cost model?
 
-## How did the authors evaluate their language? How could the evaluation be improved?
+###### How did the authors evaluate their language? How could the evaluation be improved?
 
-## What are the advantages and disadvantages of embedding Frenetic in Python?
+##### What are the advantages and disadvantages of embedding Frenetic in Python?
 
-## Describe Frenetic's runtime system? Which goals does it contribute to, and how?
+#### Describe Frenetic's runtime system? Which goals does it contribute to, and how?
 
-## Do you think it is easier to write programs in Frenetic than Nox? Why or why not?
+### Do you think it is easier to write programs in Frenetic than Nox? Why or why not?
