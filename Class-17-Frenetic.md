@@ -40,6 +40,10 @@ Feature
 - They could have had someone not on the team try to write something in the language (novice, someone in the field, literally anybody else)
 - They did some benchmarking: pretty middle of the road compared to other languages; better than NOX
 - Didn't compare themselves to any other languages in the domain
+- implemented programs in both Frenetic and Nox, and compared them based on benchmarks
+- used different packet policies to benchmark
+- evaluate usability through lines of code, although subjective
+
 
 ## What are the advantages and disadvantages of embedding Frenetic in Python?
 
