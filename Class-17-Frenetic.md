@@ -49,7 +49,7 @@
 
 ## Describe Frenetic's runtime system? Which goals does it contribute to, and how?
 
-- Contributes to dealing with potential race conditions (e.g. with event streams)
+- Contributes to dealing with potential race conditions (e.g. with event streams) 🏃‍♀️
 
 ## Do you think it is easier to write programs in Frenetic than Nox? Why or why not?
 
