@@ -28,6 +28,8 @@
 
 ## What is Frenetic's cost model? What features of the language enable this cost model?
 
+They use the phrase cost model four times and discuss briefly having one for their query language. Beyond that....
+
 ## How did the authors evaluate their language? How could the evaluation be improved?
 
 - They could have had someone not on the team try to write something in the language (novice, someone in the field, literally anybody else)
