@@ -46,3 +46,17 @@
 - Evaluates with 2 relevant criteria, potentially more non-useful criteria
 ### Strong Accept
 - Evaluates with 3 or more relevant criteria
+
+## Code Generation, Compilation and MetaProgramming
+### Reject
+ - No Codegen
+ - No Metaprogramming        
+### Conditional Accept
+- Codegen is not necessary or is not adapted from user input. Usage of metaprogramming seems cursory or unmotivated.       
+
+### Weakly Accept
+- Metaprogamming does simplify user experience in some way but implementer has not explicitly explained why it is useful (Slideshow).  
+
+### Strongly Accept
+- Usage of metaprogramming heavily simplifies artifact generation. 
+- Clear understanding of how code would like without metaprogramming and why metaprogramming simplifies user experience (OptiML, Frenetic).
