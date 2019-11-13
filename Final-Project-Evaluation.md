@@ -2,7 +2,7 @@
 
 |                                                               | Reject | Conditional Accept (Recognition) | Weak Accept (Reasoning) | Strong Accept (Radiant) |
 |---------------------------------------------------------------|---------------|-------------|-------------------------|-------------------------|
-| Software Ecosystem                                            |               |             |                         |                         |
+| Software Ecosystem                                            | Code doesn't compile | Able to set up version control with git | Able to use external library or package, and code is modular | Project has the ability to be integrated into other tools |
 | Software Engineering (Functional Programming)                 |               |             |                         |                         |
 | Abstract Syntax and Internal Representations                  |               |             |                         |                         |
 | Related Work and Background (Technical Reading)               | No mention of related work <br> No mention of domain background <br> No mention of libraries used | Mention but no comparison to related work|Summarizes related work and contrasts to own work| Explains related work in depth and makes strong comparisons to own work, |
