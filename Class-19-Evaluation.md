@@ -32,3 +32,17 @@
 ### Strong Accept
 - Syntax is intuitive and useful for the domain
 
+## Evaluation (Composing Feedback and Evaluation)
+### Ways to evaluate
+1. Performance
+2. Usability
+3. Portability
+### Reject
+- Self-evaluation not present
+### Conditional Accept
+- Evaluates in a non-useful way, e.g. doesn't compare to current standard for this domain
+- Only evaluates with one pieces
+### Weak Accept
+- Evaluates with 2 relevant criteria, potentially more non-useful criteria
+### Strong Accept
+- Evaluates with 3 or more relevant criteria
