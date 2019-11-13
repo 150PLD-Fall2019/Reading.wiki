@@ -41,12 +41,13 @@
 ### Reject 
 - Not present
 ### Conditional Accept
-- Unintelligible documentation
+- Unintelligible documentation and examples aren't clear
 ### Weak Accept
 - Language features are explained but the explanation is complicated and difficult to understand
 - Tutorial is present but the language features/implementation is not explained 
 ### Strong Accept 
 - Explanation of language features and how to use is thorough and understandable 
+- A domain expert could use the documentation, tutorial, and examples to begin writing basic programs in the language without significant friction.
 
 ## Concrete Syntax and User Interface (Language FrontEnd Design)	
 ### Reject
@@ -72,6 +73,7 @@
 - Evaluates with 2 relevant criteria, potentially more non-useful criteria
 ### Strong Accept
 - Evaluates with 3 or more relevant criteria
+- Evaluations are well-supported with strong examples, tests, or metrics
 
 ## Code Generation, Compilation and MetaProgramming
 ### Reject
