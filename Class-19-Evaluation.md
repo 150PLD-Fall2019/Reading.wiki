@@ -41,7 +41,7 @@
 ### Reject 
 - Not present
 ### Conditional Accept
-- Unintelligible documnentation
+- Unintelligible documentation
 ### Weak Accept
 - Language features are explained but the explanation is complicated and difficult to understand
 - Tutorial is present but the language features/implementation is not explained 
