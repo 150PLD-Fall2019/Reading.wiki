@@ -85,4 +85,4 @@
 
 ### Strongly Accept
 - Usage of metaprogramming heavily simplifies artifact generation. 
-- Clear understanding of how code would like without metaprogramming and why metaprogramming simplifies user experience (OptiML, Frenetic).
+- Clear understanding of how code would be like without metaprogramming and why metaprogramming simplifies user experience (OptiML, Frenetic).
