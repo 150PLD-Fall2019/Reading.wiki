@@ -1,5 +1,31 @@
 # Evaluation
 
+## Software Engineering (Functional Programming)
+### Reject
+- Lack of code artifacts or explanation of how the DSL will work.
+- Code or explanation refer to engineering tasks that are impossible
+  within a Functional paradigm.
+- The burden on the user is unreasonable, and not justified.
+
+### Conditional Accept (Recognition)
+- Code is provided, but not idiomatic.
+  Ie. overuse of the IO monad,
+  re-inventing of the wheel.
+- The engineering aspect is explained, but vague.
+- Code has trivial refactors
+    * Avoidance of useful MonadTransformer stacks
+
+### Weak Accept (Reasoning)
+- Code is clean and idiomatic
+- Explanation or Code documentation has weak points
+
+### Strong Accept (Radiant)
+- Library usage is justified
+- Code/Explanation is precise
+- Tools given to the user as well as their implementation is explained
+
+
+
 ## Abstract Syntax and Internal Representations	
 ### Reject
 - No abstract syntax/insignificant amounts of syntax
