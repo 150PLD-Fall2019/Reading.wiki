@@ -8,7 +8,7 @@
 | Related Work and Background (Technical Reading)               |               |             |                         |                         |
 | Clarity (Technical Writing and Rhetoric)                      |               |             |                         |                         |
 | Documentation and Usability                                   |               |             |                         |                         |
-| Code Generation, Compilation, and Metaprogramming             |               |             |                         |                         |
+| Code Generation, Compilation, and Metaprogramming             |  No Codegen, No Metaprogramming             |    Codegen is not necessary or is not adapted from user input. Usage of metaprogramming seems cursory or unmotivated.       |    Metaprogamming does simply user experience in some way but implementer has not explicitly explained why it is useful.                     |  Usage of metaprogramming heavily simplifies artifact generation. Clear understanding of how code would like without metaprogramming and why metaprogramming simplifies user experience.                       |
 | Concrete Syntax and User Interface (Language FrontEnd Design) |               |             |                         |                         |
 | Evaluation (Composing Feedback and Evaluation)                |               |             |                         |                         |
 | Discussion and Future Work (Metacognition)                    |               |             |                         |                         |
