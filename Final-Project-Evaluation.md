@@ -1,6 +1,6 @@
 # Final Project Evaluation
 
-|                                                               | Strong Reject | Weak Reject | Weak Accept (Reasoning) | Strong Accept (Radiant) |
+|                                                               | Reject | Conditional Accept (Recognition) | Weak Accept (Reasoning) | Strong Accept (Radiant) |
 |---------------------------------------------------------------|---------------|-------------|-------------------------|-------------------------|
 | Software Ecosystem                                            |               |             |                         |                         |
 | Software Engineering (Functional Programming)                 |               |             |                         |                         |
