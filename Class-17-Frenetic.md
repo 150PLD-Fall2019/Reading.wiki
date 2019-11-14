@@ -16,38 +16,25 @@ The cost model for Frenetic is based on the cost of executing a Frenetic query, 
 The authors implicitly evaluated their language because of their (admittedly biased) satisfaction in using it - as experts in the field, their satisfaction with the DSL carries some weight. Beyond that, they did some benchmarking that wasn't especially deep as far as benchmarking goes. It would have been useful if the paper described the experience of a non-author writing a program in Frenetic or if they compared themselves to other languages in the domain.
 
 ## What are the advantages and disadvantages of embedding Frenetic in Python?
-
 ### Advantages
-
-- It's Python! 🤢🤮
-- Familiar syntax
 - Good use of OOP design
-- It promotes adoption.
-- It promotes adoption.
 - High-level
 - Cross-platform
 - Don't care about hardware
-- Python scripting is pseudocodey
 - Can cause issues with speed (as the switch to OCaml shows)
 
 ### Disadvantages
-
-- It's Python! 🤢🤮
 - (Potentially) slow
 - No static analysis
 - It seems no avoiding overhead of Python as the controller (NOTE: Modern Frenetic can target native machine code via OCAML)
 
 ## Describe Frenetic's runtime system? Which goals does it contribute to, and how?
-
-- Contributes to dealing with potential race conditions (e.g. with event streams) 🏃‍♀️
+The runtime system of Frenetic manages the details related to "installing, uninstalling, and querying low-level packet-processing rules on physical switches". As a result, the runtime system is able to avoid racing conditions by suppressing the extraneous packets.
 
 ## Do you think it is easier to write programs in Frenetic than Nox? Why or why not?
+It seems that the abstractions in Frenetic are clearer and better suited to network programming. Frenetic seems to be a higher level language than Nox, and while there are certain tradeoffs of using a higher-level langauge (ie have less specific control), Frenetic is likely easier to program in as a result. 
 
-- Yes; the abstractions are much clearer and match our cognitive models of network programming better. Though this is subjective, since it might be necessary to have the low-level control of OpenFlow & Nox
-- Easier in some respects; syntax certainly more readable and easier to write. Easier to compose rules together.
-- Does this come at a cost? It's easier, but maybe there's a reason it's harder to do this in NOX. Maybe quite a bit slower in Frenetic?
-
-# Frenetic
+# Frenetic (all class notes)
 
 ## What abstractions and features does Frenetic provide?
 
