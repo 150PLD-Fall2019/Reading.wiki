@@ -59,7 +59,7 @@
 - You don’t need to know Maple
 - Use Kinds as a way to make two different namespaces
 ### Evaluation (Composing Feedback and Evaluation) : REJECT
--  Reject - no evaluation of the language is present
+- Reject - no evaluation of the language is present
 ### Discussion and Future Work (Metacognition) : STRONG ACCEPT
 - Strong Accept - future work is mentioned in the conclusion
 
