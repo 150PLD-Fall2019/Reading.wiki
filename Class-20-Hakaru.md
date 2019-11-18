@@ -2,6 +2,7 @@
 ## Evaluation (Mert, Patrick, Maddie, JM)
 ### Software Ecosystem 
 - We didn't feel like we could properly evaluate this for Hakaru given what was in the paper. 
+- Because Hakaru is embedded within Haskell, it can be integrated into larger Haskell programs.
 ### Software engineering
 - Documentation is well done
 - Uses Template Haskell
@@ -10,6 +11,7 @@
 ### Abstract Syntax and Internal Representations
 - Representation and syntax is appropriate for the domain
 - It allows for domain specific optimizations
+- Mentions HOAS
 - __Strong Accept__ 
 ### Related Work and Background
 - Discusses why Hakaru is not a shallow embedding like other DSLs in the domain such as Venture and Anglican
