@@ -37,7 +37,7 @@
 - At least weak accept
 - We don’t entirely agree with Software Ecosystem Rubric : Maybe instead for Software Ecosystem maybe Weak Accept is sufficient for strong accept as well 
 ### Software Engineering (Functional Programming) : STRONG ACCEPT
-    - Radiant: used Maple, code examples are explained well for those with prior Probabilistic Programming experience, which was likely their target audience 
+- Radiant: used Maple, code examples are explained well for those with prior Probabilistic Programming experience, which was likely their target audience 
 ### Abstract syntax and internal representations : STRONG ACCEPT
 - Domain-specific optimizations
 - Ease of composability 
