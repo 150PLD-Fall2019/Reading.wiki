@@ -1,4 +1,15 @@
 # Video Feedback
+Video: Harrison
+Viewer: Jack
+
+- Dropped in in-media-res without context
+- Show an example the language is suited to it
+- Show a fish
+
+- Don't focus on the language features first
+- Depth First Story Telling
+
+# Video Feedback
 
 
 Video: Jared
