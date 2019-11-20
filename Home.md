@@ -2,6 +2,25 @@ Welcome to the Reading wiki!
 
 ### Special Topics Class Topics
 
+David Zabner, Jared Chandler - SQL and DSLs for Data management
+- SQL is a domain specific language for performing queries over relational databases
+- Active Record is a model for managing data at the application layer in Ruby which one could claim is a DSL
+- Ecto is a model for managing data at the application layer in Elixir which one could claim is a DSL
+- Lync is a syntactic sugar with static analysis for writing first class queries in .NET languages (e.g. C#, F#). 
+
+Patrick Wolfe - Usability and User Testing
+- We have talked about usability and user testing in this class as evaluation methods for our DSLs. 
+- What would these look like?
+- Would probably entail us looking at an excerpt from [Rapid Contextual Design](https://dl.acm.org/citation.cfm?id=2891404) and possibly designing a user study for our language(s) as a group and asking what we would measure. 
+
+Elif Olmez - Advanced Functional Programming (Haskell) Topics
+- [GADTs](http://dev.stephendiehl.com/hask/#gadts-1)
+- [Finally Tagless form (from the Hakaru paper)](http://okmij.org/ftp/tagless-final/index.html)
+- Matt would add:
+  - [Monad Transformers](http://dev.stephendiehl.com/hask/#monad-transformers)
+  - [Dependent Types using DataKinds Language Extension](http://dev.stephendiehl.com/hask/#data-kinds)
+
+
 Matthew Harrison - Befunge Case Study - Compiling Self-Modifying Code
 - Befunge is a language designed with the goal of being as hard as possible to compile. This is due to its unique control flow, which works in two dimensions and can be redirected using <,>,^,v, and ? characters. Additionally, the language includes a command to modify the code, which combined with the built-in randomness of some other commands, leads to extremely unpredictable code. I will explore how to write a compiler for a language that is designed to be difficult to compile.
 
