@@ -1,5 +1,5 @@
 Tutorial video: https://youtu.be/e04RWQT3XXY  
-Source code: https://github.com/jingqiyang/cat-dsl  
+Example code: https://github.com/jingqiyang/cat-dsl  
 
 If you want to make it so that the language user can write their program in an entirely separate file, instead of in quasiquotes in a Haskell, watch the video above or read the instructions below!
 
@@ -50,7 +50,7 @@ makeDec _ = do
 
 In this new function, you will need the template haskell `runIO` function, and the System.Environment `lookupEnv` function. The [`runIO` function](https://hackage.haskell.org/package/template-haskell-2.15.0.0/docs/Language-Haskell-TH.html#v:runIO) allows you to run IO computations at compile-time. The IO computation that you need is [`lookupEnv`](https://hackage.haskell.org/package/base-4.12.0.0/docs/System-Environment.html#v:lookupEnv), which you will use to look up the string stored under the environment variable you used in the shell script:
 ```haskell
-  maybeArgs <- TH.runIO $ lookupEnv "CAT_FILE"
+  maybeArgs <- TH.runIO $ lookupEnv "INPUT_FILE"
   case maybeArgs of
     Nothing -> fail "Wrong number of arguments"
     Just filename -> do
@@ -73,6 +73,36 @@ yourdsl = QuasiQuoter (error "parse expression")
                       (error "parse pattern")
                       (error "parse type")
                       makeDec
+```
+
+Overall, it should look like this:
+```haskell
+yourdsl :: QuasiQuoter
+yourdsl = QuasiQuoter (error "parse expression")
+                      (error "parse pattern")
+                      (error "parse type")
+                      makeDec
+
+parseAndGenCode :: String -> Q Exp
+parseAndGenCode input = do
+  loc <- TH.location
+  let fileName = TH.loc_filename loc
+  let (line, column) = TH.loc_start loc
+
+  case yourdslParse fileName line column input of
+    Left err -> unsafePerformIO $ fail $ show err
+    Right x  -> yourdslCodeGen x
+
+
+makeDec :: String -> Q [Dec]
+makeDec _ = do
+  maybeArgs <- TH.runIO $ lookupEnv "INPUT_FILE"
+  case maybeArgs of
+    Nothing -> fail "Wrong number of arguments"
+    Just filename -> do
+      when (filename == "") (fail "No file")
+      program <- TH.runIO $ readFile filename
+      [d| main = $(parseAndGenCode program) |]
 ```
 
 #### Version 2: Q [Dec]
