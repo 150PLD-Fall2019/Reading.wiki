@@ -6,7 +6,7 @@ If you want to make it so that the language user can write their program in an e
 ## Process
 
 ### 1. Write a script that sets an environment variable to the first command line argument
-The file, maybe named <your-dsl>.sh, will look something like this:
+The file will look something like this:
 ```
 #!/bin/bash
 stack clean --full
@@ -16,7 +16,10 @@ To compile their program, your language user will run this script with their pro
 
 It's annoying to figure out how to pass command line arguments that Haskell can use at compile-time, so this is the simple work-around. Your quasiquoter module then can run IO at compile-time and retrieve the file name from the environment variable.
 
-To compile and run at once, just add the line `stack exec cat-dsl` to the script. Don't forget to mark as executable: `chmod 775 <your-dsl>.sh`
+You need to call `stack clean --full` so that the Haskell compiler recompiles every time. Otherwise, it will see the empty main program we're about to write and skip compiling.
+
+Don't forget to mark as executable: `chmod 775 <your-compile-script>.sh`  
+To compile and run at once, just add the line `stack exec <your-dsl-executable>`
 
 ### 2. Change the quasiquoter module to parse input from the user's file instead of the input inside the quasi quotes
 #### Version 1: Q Exp
@@ -82,5 +85,11 @@ makeDec _ = do
       parseAndGenCode program
 ```
 
-### 3. Change the main function and put the program in a separate file
-Now since 
+### 3. Change the Main module and put the program in a separate file
+Now since the quasiquoter will ignore the input string inside quasiquotes, your Main module can look like this:
+```haskell
+[yourdsl| |]
+```
+
+You can put your actual program in a separate file, and compile with `./<your_compile_script>.sh <program_file_name>`  
+Run with `stack exec <your-dsl-executable>`
