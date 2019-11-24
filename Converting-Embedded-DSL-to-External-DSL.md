@@ -1,7 +1,8 @@
 Tutorial video: https://youtu.be/e04RWQT3XXY  
 Example code: https://github.com/jingqiyang/cat-dsl  
+Thanks Matt for all the help in office hours!
 
-If you want to make it so that the language user can write their program in an entirely separate file, instead of in quasiquotes in a Haskell, watch the video above or read the instructions below!
+If you want to make it so that the language user can write their program in an entirely separate file, instead of in quasiquotes in Haskell, watch the video above or read the instructions below!
 
 ## Process
 
