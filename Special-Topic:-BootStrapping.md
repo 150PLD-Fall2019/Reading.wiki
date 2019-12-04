@@ -17,4 +17,4 @@ Fucking Why?
 Examples
 * The first Scala compiler was written in Pizza (an experimental language by Martin Odersky). For version 2.0, the compiler was completely re-written in Scala.
 * The first LISP compiler was incrementally written and tested using the pre-existing LISP interpreter until the creators were confident that it could compile itself.
-* Haskell, C, C++, Python, and Rust are all bootstrapped, to name a few. There is a more comprehensive list on [Wikipedia](https://en.wikipedia.org/wiki/Bootstrapping_(compilers)#List_of_languages_having_self-hosting_compilers)
+* Haskell, C, C++, Python, and Rust are all bootstrapped, to name a few. There is a more comprehensive list on Wikipedia: [List of Bootstrapped Compilers](https://en.wikipedia.org/wiki/Bootstrapping_(compilers)#List_of_languages_having_self-hosting_compilers)
