@@ -21,3 +21,5 @@ Examples
 
 Jake's Exercise:
 [T-Diagram Reading](Files/T-Diagrams.pdf)
+[T-Diagram Exercise](Files/BootstrapExercise.docx)
+[T-Diagram Solutions](Files/BootstrapSolutions.docx)
