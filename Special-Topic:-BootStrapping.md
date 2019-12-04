@@ -12,4 +12,9 @@ Fucking Why?
 * Compiler developers and bug reporters only need to know the language being compiled.
     * In addition, people who are really passionate about the language and who want to make extensions to it already have the tools to do so because the compiler is written in that language. They can just go and do it.
 * If the language you're writing is a higher-level language than whatever you used to compile the original compiler, it might be easier and/or nicer to work in.
-* It represents some sort of consistency check as the compiler should be able to compile itself into its own object code.
+* It represents some sort of consistency check as the compiler should be able to compile itself into its own object code.  
+
+Examples
+* The first Scala compiler was written in Pizza (an experimental language by Martin Odersky). For version 2.0, the compiler was completely re-written in Scala.
+* The first LISP compiler was incrementally written and tested using the pre-existing LISP interpreter until the creators were confident that it could compile itself.
+* Haskell, C, C++, Python, and Rust are all bootstrapped, to name a few. There is a more comprehensive list on [Wikipedia](https://en.wikipedia.org/wiki/Bootstrapping_(compilers)#List_of_languages_having_self-hosting_compilers)
