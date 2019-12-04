@@ -26,10 +26,7 @@ Matthew Harrison - Befunge Case Study - Compiling Self-Modifying Code
 - [compiler documentation] (https://github.com/adrianton3/befunjit)
 - [blog] (https://adrianton3.github.io/blog/art/just-in-time-befunge/just-in-time-befunge)
 - [visualizer] (http://adrianton3.github.io/befunjit/demos/visualizer-lazy/visualizer.html)
-- 2>:3g" "-!v\  g30          <
- |!`"O":+1_:.:03p>03g+:"O"`|
- @               ^  p3\" ":<
-2 234567890123456789012345678901234567890123456789012345678901234567890123456789
+- [Wiki with Examples] (https://esolangs.org/wiki/Befunge)
 
 Harrison Kaiser - Elm Language - A look at a DSL's evolution over time
 - Elm is a programming language which compiles to JavaScript and is designed specifically for building web applications. Of interest to us is the ability of the language to change over time. Both in the syntax and evaluation model Elm has changed in response to real-world use as opposed to cool new ideas. The results of this kind of design have a deep downstream effect on the software ecosystem.  
