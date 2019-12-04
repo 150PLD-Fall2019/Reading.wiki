@@ -20,6 +20,6 @@ Examples
 * Haskell, C, C++, Python, and Rust are all bootstrapped, to name a few. There is a more comprehensive list on Wikipedia: [List of Bootstrapped Compilers](https://en.wikipedia.org/wiki/Bootstrapping_(compilers)#List_of_languages_having_self-hosting_compilers)  
 
 Jake's Exercise:
-[T-Diagram Reading](Files/T-Diagrams.pdf)
-[T-Diagram Exercise](Files/BootstrapExercise.docx)
+[T-Diagram Reading](Files/T-Diagrams.pdf)  
+[T-Diagram Exercise](Files/BootstrapExercise.docx)  
 [T-Diagram Solutions](Files/BootstrapSolutions.docx)
